@@ -1,5 +1,18 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+<html lang="zh-CN"><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -16,37 +29,96 @@ This is a Japanese test post to show you how japanese is displayed.
     
   </title>
 
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+  {  
+  <link rel="stylesheet" href="/css/main.min.b161a3814ea2c60b94a79f7ca121920e468bc2909569c37f166565df3dc6d9bc95c6190b467a72ca256d618cf8611d0e3d2146c59a3486d3d56fe98d0a9796ad.css" integrity="sha512-sWGjgU6ixguUp598oSGSDkaLwpCVacN/FmVl3z3G2byVxhkLRnpyyiVtYYz4YR0OPSFGxZo0htPVb&#43;mNCpeWrQ==" />
+  
 
-  <link rel="shortcut icon" type="image/x-icon" href="/" />
-  
-  
-  
-  <link rel="stylesheet" href="/css/main.d17ba0a953da041c28e9e276671c2dfbec283d9438987dbb83ffee8584e36afae20a0277cbdd311822cae8c676659209ca3a1e49c700dd5be1f8e1c0c56fc41a.css" integrity="sha512-0XugqVPaBBwo6eJ2Zxwt&#43;&#43;woPZQ4mH27g//uhYTjavriCgJ3y90xGCLK6MZ2ZZIJyjoeSccA3Vvh&#43;OHAxW/EGg==" />
-  
-</head>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&family=Noto+Serif+SC&display=swap" rel="stylesheet"><body a="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&family=Noto+Serif+SC&display=swap" rel="stylesheet">
+ 
+</head><body a="dark">
         <main class="page-content" aria-label="Content">
             <div class="w">
                 <div class="post-meta">
-                    <p><a href="http://localhost:1313/">首页</a> | <a href="http://localhost:1313/about">关于</a> | <a href="http://localhost:1313/posts">归档</a> | <a href="http://localhost:1313/friends">友邻</a> | <a href="http://localhost:1313/others">其他</a> | <a href="index.xml">RSS</a></p>
+                    <p><a href="http://localhost:1313/">首页</a></p> 
+                    <p><a href="http://localhost:1313/about">关于</a></p> 
+                    <p><a href="http://localhost:1313/posts">归档</a></p> 
+                    <p><a href="http://localhost:1313/friends/">友邻</a></p> 
+                    <p><a href="http://localhost:1313/categories/">标签</a></p>
                 </div>
 
+
+<script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+    <button id="back-to-top">
+    <img src="/images/f8ce4d5d.gif" alt="Back to top" />
+    </button>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("back-to-top").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    });
+    </script>
+
+
 <article>
+    <div class="article_inside">
     <h1>Language Tests</h1>
+
+    <div class="post-categories-inarticle">
+        
+    </div>
 
     <div class="postmeta">
         <p>
-            <time datetime="2020-07-08 00:00:00 &#43;0800 &#43;0800">
+            <time datetime="2020-07-08T00:00:00&#43;08:00">
                 2020-07-08
             </time>
             • 约1458字
         </p>
     </div>
 
-    
+    <div style="position: fixed; right:3px; max-width:400px; overflow:auto; top: 100px; width: 12vw; bottom:50px; font-size: 90%;">
+        
+
+
+
+
+
+  <div class="post-toc" id="post-toc">
+    <aside>
+      
+      
+      <nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#1-日本語テスト">1. 日本語テスト</a></li>
+        <li><a href="#2-繁体中文测试">2. 繁体中文测试</a></li>
+        <li><a href="#3-简体中文测试">3. 简体中文测试</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+    </aside>
+    <a href="#" id="toc-toggle"></a>
+  </div>
+
+
+    </div>
     <p>Note: I took this test post from <a href="https://github.com/huangyz0918/moving">moving</a>, which is another Jekyll theme which is better that this one so I should not have linked it because now you will decide to use it instead of mine.</p>
 <h3 id="1-日本語テスト">1. 日本語テスト</h3>
 <p>This is a Japanese test post to show you how japanese is displayed.</p>
@@ -77,8 +149,77 @@ This is a Japanese test post to show you how japanese is displayed.
 <p>因林可相儿应满军，热影省条律因资再，整肃赤心将届。 局广写两量备验还，南教事争工民的，备进研上布。 素身电活非直，速这区交示从，百层达。 资量那毛什京身，白这快。 半打容三手开常价或，手严量般象式效，名可重芽门适。 来设什一我么，光界美么或，住身式准。 造酸改表委验众办地百养，商物战众本列听度名院，制压录丽快与千机内。 住需当四议决得命南然照按民置，当住命形金决否矿单外。 气象理离开新集增际，三划方工义很年关，拉许准孝口。 构片出干计由备美打养，持育总指承入无己。</p>
 <p>From <a href="http://www.cancms.com/content/dummytext">假文生成器， lorem ipsum Chinese</a></p>
 
+    <div class="pre-next">
+        
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2020-07-08-very-very-very-long-title-and-very-very-very-short-content/">&lt;&lt; very very very long title and very very very short content</a>
+        
+        
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2020-07-09-post-example-with-hr/">hr >></a>
+        
+    </div>
+    </div>
+
+    
+
+    
+
 </article>
+
+
+    <footer class="site-footer">
+  <p>&copy; 2022-2026 · 
+    <span id="site-running-yd"></span>
+  </p>
+</footer>
+
+<script>
+  (function () {
+    
+    const start = new Date(2022, 4, 2); 
+
+    
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    
+    let anniversary = new Date(today.getFullYear(), start.getMonth(), start.getDate());
+
+    
+    if (anniversary > today) {
+      anniversary = new Date(today.getFullYear() - 1, start.getMonth(), start.getDate());
+    }
+
+    
+    const years = anniversary.getFullYear() - start.getFullYear();
+
+    
+    const days = Math.floor((today - anniversary) / 86400000);
+
+    
+    document.getElementById('site-running-yd').textContent = `${years} 年 ${days} 天`;
+  })();
+</script>
+
+
+<script src="https://immmmm.com/view-image.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  
+  if (window.ViewImage) {
+    ViewImage.init(
+      '.gallery-photo img, img.zoomable, .article_inside img:not(.blobcatand):not(.emoji), .article2_inside img:not(.blobcatand):not(.emoji)'
+    );
+  }
+});
+</script>
+
 
             </div>
         </main>
     </body></html>
+
+
+<script src="https://cdn.jsdelivr.net/gh/ZhaoUncle/image@main/static/mouse-click.js"></script>
+<canvas id="mouseClickCanvas" style="position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none;"></canvas>
+
+

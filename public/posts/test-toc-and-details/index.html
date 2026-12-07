@@ -1,5 +1,18 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+<html lang="zh-CN"><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -18,39 +31,80 @@ You can of course find this post (../themes/nostyleplease/content/posts/test-toc
     
   </title>
 
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+  {  
+  <link rel="stylesheet" href="/css/main.min.b161a3814ea2c60b94a79f7ca121920e468bc2909569c37f166565df3dc6d9bc95c6190b467a72ca256d618cf8611d0e3d2146c59a3486d3d56fe98d0a9796ad.css" integrity="sha512-sWGjgU6ixguUp598oSGSDkaLwpCVacN/FmVl3z3G2byVxhkLRnpyyiVtYYz4YR0OPSFGxZo0htPVb&#43;mNCpeWrQ==" />
+  
 
-  <link rel="shortcut icon" type="image/x-icon" href="/" />
-  
-  
-  
-  <link rel="stylesheet" href="/css/main.d17ba0a953da041c28e9e276671c2dfbec283d9438987dbb83ffee8584e36afae20a0277cbdd311822cae8c676659209ca3a1e49c700dd5be1f8e1c0c56fc41a.css" integrity="sha512-0XugqVPaBBwo6eJ2Zxwt&#43;&#43;woPZQ4mH27g//uhYTjavriCgJ3y90xGCLK6MZ2ZZIJyjoeSccA3Vvh&#43;OHAxW/EGg==" />
-  
-</head>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&family=Noto+Serif+SC&display=swap" rel="stylesheet"><body a="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&family=Noto+Serif+SC&display=swap" rel="stylesheet">
+ 
+</head><body a="dark">
         <main class="page-content" aria-label="Content">
             <div class="w">
                 <div class="post-meta">
-                    <p><a href="http://localhost:1313/">首页</a> | <a href="http://localhost:1313/about">关于</a> | <a href="http://localhost:1313/posts">归档</a> | <a href="http://localhost:1313/friends">友邻</a> | <a href="http://localhost:1313/others">其他</a> | <a href="index.xml">RSS</a></p>
+                    <p><a href="http://localhost:1313/">首页</a></p> 
+                    <p><a href="http://localhost:1313/about">关于</a></p> 
+                    <p><a href="http://localhost:1313/posts">归档</a></p> 
+                    <p><a href="http://localhost:1313/friends/">友邻</a></p> 
+                    <p><a href="http://localhost:1313/categories/">标签</a></p>
                 </div>
 
+
+<script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+    <button id="back-to-top">
+    <img src="/images/f8ce4d5d.gif" alt="Back to top" />
+    </button>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("back-to-top").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    });
+    </script>
+
+
 <article>
+    <div class="article_inside">
     <h1>Test TOC, deatails and styles</h1>
+
+    <div class="post-categories-inarticle">
+        
+    </div>
 
     <div class="postmeta">
         <p>
-            <time datetime="2024-08-18 13:34:54 &#43;0200 &#43;0200">
+            <time datetime="2024-08-18T13:34:54&#43;02:00">
                 2024-08-18
             </time>
             • 约207字
         </p>
     </div>
 
-    
-        <aside  class="toc" >
-            <nav id="TableOfContents">
+    <div style="position: fixed; right:3px; max-width:400px; overflow:auto; top: 100px; width: 12vw; bottom:50px; font-size: 90%;">
+        
+
+
+
+
+
+  <div class="post-toc" id="post-toc">
+    <aside>
+      
+      
+      <nav id="TableOfContents">
   <ul>
     <li><a href="#table-of-content">Table of Content</a>
       <ul>
@@ -67,14 +121,18 @@ You can of course find this post (../themes/nostyleplease/content/posts/test-toc
     <li><a href="#styles">Styles</a></li>
   </ul>
 </nav>
-        </aside>
-    
+    </aside>
+    <a href="#" id="toc-toggle"></a>
+  </div>
+
+
+    </div>
     <h2 id="table-of-content">Table of Content</h2>
 <h3 id="what-it-is">What it is?</h3>
 <p>TOC is the box you see at the very top of this post. It may be framed (or not).</p>
 <h3 id="how-to-enable-toc">How to enable TOC?</h3>
 <p>To enable it, all you need to do when creating a new post at the very top is to insert the code:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span>toc = <span style="color:#f00">true</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span>toc = <span style="color:#f00">true</span>
 </span></span><span style="display:flex;"><span>tocBorder = <span style="color:#f00">true</span>
 </span></span></code></pre></div><p>You can of course find this post (../themes/nostyleplease/content/posts/test-toc-and-details.md) and open in editor to see how it&rsquo;s working.</p>
 <h2 id="details">Details</h2>
@@ -94,7 +152,7 @@ You can of course find this post (../themes/nostyleplease/content/posts/test-toc
 <ul>
 <li>
 <p>go to ../themes/nostyleplease/config.toml and find:</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span>appearance = <span style="color:#87ceeb">&#34;auto&#34;</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span>appearance = <span style="color:#87ceeb">&#34;auto&#34;</span>
 </span></span></code></pre></div><p>you can change it to 2 predefined styles: <strong>light</strong> and <strong>dark</strong>. It can be also set to <strong>auto</strong> and the color scheme will match the user&rsquo;s system style.</p>
 </li>
 <li>
@@ -102,8 +160,77 @@ You can of course find this post (../themes/nostyleplease/content/posts/test-toc
 </li>
 </ul>
 
+    <div class="pre-next">
+        
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2024-06-23/">&lt;&lt; 黑色的未来掌握在我手里</a>
+        
+        
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2024-08-28/">人生为什么不能是星露谷 >></a>
+        
+    </div>
+    </div>
+
+    
+
+    
+
 </article>
+
+
+    <footer class="site-footer">
+  <p>&copy; 2022-2026 · 
+    <span id="site-running-yd"></span>
+  </p>
+</footer>
+
+<script>
+  (function () {
+    
+    const start = new Date(2022, 4, 2); 
+
+    
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    
+    let anniversary = new Date(today.getFullYear(), start.getMonth(), start.getDate());
+
+    
+    if (anniversary > today) {
+      anniversary = new Date(today.getFullYear() - 1, start.getMonth(), start.getDate());
+    }
+
+    
+    const years = anniversary.getFullYear() - start.getFullYear();
+
+    
+    const days = Math.floor((today - anniversary) / 86400000);
+
+    
+    document.getElementById('site-running-yd').textContent = `${years} 年 ${days} 天`;
+  })();
+</script>
+
+
+<script src="https://immmmm.com/view-image.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  
+  if (window.ViewImage) {
+    ViewImage.init(
+      '.gallery-photo img, img.zoomable, .article_inside img:not(.blobcatand):not(.emoji), .article2_inside img:not(.blobcatand):not(.emoji)'
+    );
+  }
+});
+</script>
+
 
             </div>
         </main>
     </body></html>
+
+
+<script src="https://cdn.jsdelivr.net/gh/ZhaoUncle/image@main/static/mouse-click.js"></script>
+<canvas id="mouseClickCanvas" style="position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none;"></canvas>
+
+

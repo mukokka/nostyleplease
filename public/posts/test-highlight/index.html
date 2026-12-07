@@ -1,5 +1,18 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+<html lang="zh-CN"><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -326,44 +339,106 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
     
   </title>
 
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+  {  
+  <link rel="stylesheet" href="/css/main.min.b161a3814ea2c60b94a79f7ca121920e468bc2909569c37f166565df3dc6d9bc95c6190b467a72ca256d618cf8611d0e3d2146c59a3486d3d56fe98d0a9796ad.css" integrity="sha512-sWGjgU6ixguUp598oSGSDkaLwpCVacN/FmVl3z3G2byVxhkLRnpyyiVtYYz4YR0OPSFGxZo0htPVb&#43;mNCpeWrQ==" />
+  
 
-  <link rel="shortcut icon" type="image/x-icon" href="/" />
-  
-  
-  
-  <link rel="stylesheet" href="/css/main.d17ba0a953da041c28e9e276671c2dfbec283d9438987dbb83ffee8584e36afae20a0277cbdd311822cae8c676659209ca3a1e49c700dd5be1f8e1c0c56fc41a.css" integrity="sha512-0XugqVPaBBwo6eJ2Zxwt&#43;&#43;woPZQ4mH27g//uhYTjavriCgJ3y90xGCLK6MZ2ZZIJyjoeSccA3Vvh&#43;OHAxW/EGg==" />
-  
-</head>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&family=Noto+Serif+SC&display=swap" rel="stylesheet"><body a="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&family=Noto+Serif+SC&display=swap" rel="stylesheet">
+ 
+</head><body a="dark">
         <main class="page-content" aria-label="Content">
             <div class="w">
                 <div class="post-meta">
-                    <p><a href="http://localhost:1313/">首页</a> | <a href="http://localhost:1313/about">关于</a> | <a href="http://localhost:1313/posts">归档</a> | <a href="http://localhost:1313/friends">友邻</a> | <a href="http://localhost:1313/others">其他</a> | <a href="index.xml">RSS</a></p>
+                    <p><a href="http://localhost:1313/">首页</a></p> 
+                    <p><a href="http://localhost:1313/about">关于</a></p> 
+                    <p><a href="http://localhost:1313/posts">归档</a></p> 
+                    <p><a href="http://localhost:1313/friends/">友邻</a></p> 
+                    <p><a href="http://localhost:1313/categories/">标签</a></p>
                 </div>
 
+
+<script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+    <button id="back-to-top">
+    <img src="/images/f8ce4d5d.gif" alt="Back to top" />
+    </button>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("back-to-top").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    });
+    </script>
+
+
 <article>
+    <div class="article_inside">
     <h1>Test Highlight</h1>
+
+    <div class="post-categories-inarticle">
+        
+    </div>
 
     <div class="postmeta">
         <p>
-            <time datetime="2022-08-26 22:29:10 &#43;0800 &#43;0800">
+            <time datetime="2022-08-26T22:29:10&#43;08:00">
                 2022-08-26
             </time>
             • 约1028字
         </p>
     </div>
 
-    
+    <div style="position: fixed; right:3px; max-width:400px; overflow:auto; top: 100px; width: 12vw; bottom:50px; font-size: 90%;">
+        
+
+
+
+
+
+  <div class="post-toc" id="post-toc">
+    <aside>
+      
+      
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#test-for-c">Test for C</a></li>
+    <li><a href="#test-for-java">Test for Java</a></li>
+    <li><a href="#test-for-perl">Test for Perl</a></li>
+    <li><a href="#test-for-python">Test for Python</a></li>
+    <li><a href="#test-for-bash">Test for Bash</a></li>
+    <li><a href="#test-for-haskell">Test for Haskell</a></li>
+    <li><a href="#test-for-php">Test for PHP</a></li>
+    <li><a href="#test-for-javascript">Test for Javascript</a></li>
+    <li><a href="#test-for-html">Test for HTML</a></li>
+    <li><a href="#test-for-css">Test for CSS</a></li>
+  </ul>
+</nav>
+    </aside>
+    <a href="#" id="toc-toggle"></a>
+  </div>
+
+
+    </div>
     <h2 id="test-for-c">Test for C</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c" data-lang="c"><span style="display:flex;"><span><span style="color:#e5e5e5">#define UNICODE
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-c" data-lang="c"><span style="display:flex;"><span><span style="color:#e5e5e5">#define UNICODE
 </span></span></span><span style="display:flex;"><span><span style="color:#e5e5e5">#include</span> <span style="color:#e5e5e5">&lt;windows.h&gt;</span><span style="color:#e5e5e5">
-</span></span></span><span style="display:flex;"><span><span style="color:#e5e5e5"></span> 
+</span></span></span><span style="display:flex;"><span> 
 </span></span><span style="display:flex;"><span><span style="color:#ee82ee">int</span> <span style="color:#ff0">main</span>(<span style="color:#ee82ee">int</span> argc, <span style="color:#ee82ee">char</span> **argv) {
 </span></span><span style="display:flex;"><span>  <span style="color:#ee82ee">int</span> speed = <span style="color:#f60">0</span>, speed1 = <span style="color:#f60">0</span>, speed2 = <span style="color:#f60">0</span>; <span style="color:#0f0">// 1-20
-</span></span></span><span style="display:flex;"><span><span style="color:#0f0"></span>  <span style="color:#ff0">printf</span>(<span style="color:#87ceeb">&#34;Set Mouse Speed by Maverick</span><span style="color:#87ceeb">\n</span><span style="color:#87ceeb">&#34;</span>);
+</span></span></span><span style="display:flex;"><span>  <span style="color:#ff0">printf</span>(<span style="color:#87ceeb">&#34;Set Mouse Speed by Maverick</span><span style="color:#87ceeb">\n</span><span style="color:#87ceeb">&#34;</span>);
 </span></span><span style="display:flex;"><span> 
 </span></span><span style="display:flex;"><span>  <span style="color:#ff0">SystemParametersInfo</span>(SPI_GETMOUSESPEED, <span style="color:#f60">0</span>, &amp;speed, <span style="color:#f60">0</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#ff0">printf</span>(<span style="color:#87ceeb">&#34;Current speed: %2d</span><span style="color:#87ceeb">\n</span><span style="color:#87ceeb">&#34;</span>, speed);
@@ -373,19 +448,19 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span><span style="display:flex;"><span>  <span style="color:#f00">if</span> (argc &gt;= <span style="color:#f60">3</span>) <span style="color:#ff0">sscanf</span>(argv[<span style="color:#f60">2</span>], <span style="color:#87ceeb">&#34;%d&#34;</span>, &amp;speed2);
 </span></span><span style="display:flex;"><span> 
 </span></span><span style="display:flex;"><span>  <span style="color:#f00">if</span> (argc == <span style="color:#f60">2</span>) <span style="color:#0f0">// set speed to first value
-</span></span></span><span style="display:flex;"><span><span style="color:#0f0"></span>    speed = speed1;
+</span></span></span><span style="display:flex;"><span>    speed = speed1;
 </span></span><span style="display:flex;"><span>  <span style="color:#f00">else</span> <span style="color:#f00">if</span> (speed == speed1 || speed == speed2) <span style="color:#0f0">// alternate
-</span></span></span><span style="display:flex;"><span><span style="color:#0f0"></span>    speed = speed1 + speed2 - speed;
+</span></span></span><span style="display:flex;"><span>    speed = speed1 + speed2 - speed;
 </span></span><span style="display:flex;"><span>  <span style="color:#f00">else</span>
 </span></span><span style="display:flex;"><span>    speed = speed1;  <span style="color:#0f0">// start with first value
-</span></span></span><span style="display:flex;"><span><span style="color:#0f0"></span> 
+</span></span></span><span style="display:flex;"><span> 
 </span></span><span style="display:flex;"><span>  <span style="color:#ff0">SystemParametersInfo</span>(SPI_SETMOUSESPEED, <span style="color:#f60">0</span>,  speed, <span style="color:#f60">0</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#ff0">SystemParametersInfo</span>(SPI_GETMOUSESPEED, <span style="color:#f60">0</span>, &amp;speed, <span style="color:#f60">0</span>);
 </span></span><span style="display:flex;"><span>  <span style="color:#ff0">printf</span>(<span style="color:#87ceeb">&#34;New speed:     %2d</span><span style="color:#87ceeb">\n</span><span style="color:#87ceeb">&#34;</span>, speed);
 </span></span><span style="display:flex;"><span>  <span style="color:#f00">return</span> <span style="color:#f60">0</span>;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><h2 id="test-for-java">Test for Java</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#f00">import</span> java.util.Map;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-java" data-lang="java"><span style="display:flex;"><span><span style="color:#f00">import</span> java.util.Map;
 </span></span><span style="display:flex;"><span><span style="color:#f00">import</span> java.util.TreeSet;
 </span></span><span style="display:flex;"><span> 
 </span></span><span style="display:flex;"><span><span style="color:#f00">public</span> <span style="color:#f00">class</span> GetEnv {
@@ -403,7 +478,7 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span><span style="display:flex;"><span>  }    
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div><h2 id="test-for-perl">Test for Perl</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-perl" data-lang="perl"><span style="display:flex;"><span><span style="color:#0f0">#!perl -w</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-perl" data-lang="perl"><span style="display:flex;"><span><span style="color:#0f0">#!perl -w</span>
 </span></span><span style="display:flex;"><span> 
 </span></span><span style="display:flex;"><span><span style="color:#0f0"># Time-stamp: &lt;2002/04/06, 13:12:13 (EST), maverick, csvformat.pl&gt;</span>
 </span></span><span style="display:flex;"><span><span style="color:#0f0"># Two pass CSV file to table formatter</span>
@@ -437,7 +512,7 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span><span style="display:flex;"><span>}
 </span></span><span style="display:flex;"><span>close F;
 </span></span></code></pre></div><h2 id="test-for-python">Test for Python</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#0f0"># test python (sample from offlineimap)</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#0f0"># test python (sample from offlineimap)</span>
 </span></span><span style="display:flex;"><span> 
 </span></span><span style="display:flex;"><span><span style="color:#f00">class</span> ExitNotifyThread(Thread):
 </span></span><span style="display:flex;"><span>    <span style="color:#87ceeb">&#34;&#34;&#34;This class is designed to alert a &#34;monitor&#34; to the fact that a thread has
@@ -505,8 +580,8 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span></span><span style="display:flex;"><span><span style="color:#87ceeb">        set.&#34;&#34;&#34;</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f00">return</span> self.exitmessage
 </span></span></code></pre></div><h2 id="test-for-bash">Test for Bash</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#e5e5e5">#!/bin/bash
-</span></span></span><span style="display:flex;"><span><span style="color:#e5e5e5"></span>cd <span style="color:#eedd82">$ROOT_DIR</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#e5e5e5">#!/bin/bash
+</span></span></span><span style="display:flex;"><span>cd <span style="color:#eedd82">$ROOT_DIR</span>
 </span></span><span style="display:flex;"><span><span style="color:#eedd82">DOT_FILES</span>=<span style="color:#87ceeb">&#34;lastpass weechat ssh Xauthority&#34;</span>
 </span></span><span style="display:flex;"><span><span style="color:#f00">for</span> dotfile in <span style="color:#eedd82">$DOT_FILES</span>; <span style="color:#f00">do</span> conform_link <span style="color:#87ceeb">&#34;</span><span style="color:#eedd82">$DATA_DIR</span><span style="color:#87ceeb">/</span><span style="color:#eedd82">$dotfile</span><span style="color:#87ceeb">&#34;</span> <span style="color:#87ceeb">&#34;.</span><span style="color:#eedd82">$dotfile</span><span style="color:#87ceeb">&#34;</span>; <span style="color:#f00">done</span>
 </span></span><span style="display:flex;"><span> 
@@ -521,17 +596,17 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span><span style="display:flex;"><span>            ]];
 </span></span><span style="display:flex;"><span>            <span style="color:#f00">then</span> <span style="color:#0f0"># no difference with current backup</span>
 </span></span><span style="display:flex;"><span>                logger <span style="color:#87ceeb">&#34;</span><span style="color:#eedd82">$LOG_PREFIX</span><span style="color:#87ceeb">: crontab live settings match stored &#34;</span><span style="color:#87ceeb">\
-</span></span></span><span style="display:flex;"><span><span style="color:#87ceeb"></span>                    <span style="color:#87ceeb">&#34;settings; no restore required&#34;</span>
+</span></span></span><span style="display:flex;"><span>                    <span style="color:#87ceeb">&#34;settings; no restore required&#34;</span>
 </span></span><span style="display:flex;"><span>                rm ~/tmp/crontab-conflict-arch
 </span></span><span style="display:flex;"><span>            <span style="color:#f00">else</span> <span style="color:#0f0"># current crontab settings in file do not match live settings</span>
 </span></span><span style="display:flex;"><span>                crontab <span style="color:#eedd82">$ROOT_DIR</span>/<span style="color:#eedd82">$CONF_DIR</span>/cron/crontab-current-arch
 </span></span><span style="display:flex;"><span>                logger <span style="color:#87ceeb">&#34;</span><span style="color:#eedd82">$LOG_PREFIX</span><span style="color:#87ceeb">: crontab stored settings conflict with &#34;</span><span style="color:#87ceeb">\
-</span></span></span><span style="display:flex;"><span><span style="color:#87ceeb"></span>                    <span style="color:#87ceeb">&#34;live settings; stored settings restored. &#34;</span><span style="color:#87ceeb">\
-</span></span></span><span style="display:flex;"><span><span style="color:#87ceeb"></span>                    <span style="color:#87ceeb">&#34;Previous settings recorded in ~/tmp/crontab-conflict-arch.&#34;</span>
+</span></span></span><span style="display:flex;"><span>                    <span style="color:#87ceeb">&#34;live settings; stored settings restored. &#34;</span><span style="color:#87ceeb">\
+</span></span></span><span style="display:flex;"><span>                    <span style="color:#87ceeb">&#34;Previous settings recorded in ~/tmp/crontab-conflict-arch.&#34;</span>
 </span></span><span style="display:flex;"><span>        <span style="color:#f00">fi</span>
 </span></span><span style="display:flex;"><span>    ;;
 </span></span></code></pre></div><h2 id="test-for-haskell">Test for Haskell</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-haskell" data-lang="haskell"><span style="display:flex;"><span><span style="color:#0f0">{-# LANGUAGE OverloadedStrings #-}</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-haskell" data-lang="haskell"><span style="display:flex;"><span><span style="color:#0f0">{-# LANGUAGE OverloadedStrings #-}</span>
 </span></span><span style="display:flex;"><span><span style="color:#f00">module</span> Main <span style="color:#f00">where</span>
 </span></span><span style="display:flex;"><span> 
 </span></span><span style="display:flex;"><span><span style="color:#0f0">--import Prelude hiding (id)</span>
@@ -572,7 +647,7 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span><span style="display:flex;"><span><span style="color:#ff0">sass</span> = getResourceString &gt;&gt;&gt; unixFilter <span style="color:#87ceeb">&#34;sass&#34;</span> [<span style="color:#87ceeb">&#34;-s&#34;</span>, <span style="color:#87ceeb">&#34;--scss&#34;</span>]
 </span></span><span style="display:flex;"><span>                         &gt;&gt;&gt; arr compressCss
 </span></span></code></pre></div><h2 id="test-for-php">Test for PHP</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-php" data-lang="php"><span style="display:flex;"><span>&lt;?php
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-php" data-lang="php"><span style="display:flex;"><span>&lt;?php
 </span></span><span style="display:flex;"><span><span style="color:#f00">require_once</span>(<span style="color:#eedd82">$GLOBALS</span>[<span style="color:#87ceeb">&#39;g_campsiteDir&#39;</span>]. <span style="color:#87ceeb">&#34;/</span><span style="color:#87ceeb">$ADMIN_DIR</span><span style="color:#87ceeb">/country/common.php&#34;</span>);
 </span></span><span style="display:flex;"><span><span style="color:#f00">require_once</span>(<span style="color:#eedd82">$GLOBALS</span>[<span style="color:#87ceeb">&#39;g_campsiteDir&#39;</span>]. <span style="color:#87ceeb">&#34;/classes/SimplePager.php&#34;</span>);
 </span></span><span style="display:flex;"><span>camp_load_translation_strings(<span style="color:#87ceeb">&#34;api&#34;</span>);
@@ -602,7 +677,7 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span><span style="display:flex;"><span>    &lt;/tr&gt;
 </span></span><span style="display:flex;"><span>&lt;/table&gt;
 </span></span></code></pre></div><h2 id="test-for-javascript">Test for Javascript</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#f00">import</span> isTypedArray from <span style="color:#87ceeb">&#39;lodash/isTypedArray&#39;</span>;
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-js" data-lang="js"><span style="display:flex;"><span><span style="color:#f00">import</span> isTypedArray from <span style="color:#87ceeb">&#39;lodash/isTypedArray&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#f00">import</span> reverse from <span style="color:#87ceeb">&#39;lodash/reverse&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#f00">import</span> sortBy from <span style="color:#87ceeb">&#39;lodash/sortBy&#39;</span>;
 </span></span><span style="display:flex;"><span><span style="color:#f00">import</span> take from <span style="color:#87ceeb">&#39;lodash/take&#39;</span>;
@@ -628,7 +703,7 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span><span style="display:flex;"><span>  <span style="color:#f00">return</span> topK;
 </span></span><span style="display:flex;"><span>};
 </span></span></code></pre></div><h2 id="test-for-html">Test for HTML</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-html" data-lang="html"><span style="display:flex;"><span><span style="color:#e5e5e5">&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD HTML 4.01 Transitional//EN&#34;&gt;</span>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-html" data-lang="html"><span style="display:flex;"><span><span style="color:#e5e5e5">&lt;!DOCTYPE html PUBLIC &#34;-//W3C//DTD HTML 4.01 Transitional//EN&#34;&gt;</span>
 </span></span><span style="display:flex;"><span>&lt;html&gt;&lt;head&gt;
 </span></span><span style="display:flex;"><span>&lt;title&gt;A Tiny Page&lt;/title&gt;
 </span></span><span style="display:flex;"><span>&lt;style type=<span style="color:#87ceeb">&#34;text/css&#34;</span>&gt;
@@ -649,7 +724,7 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span><span style="display:flex;"><span>&lt;p&gt;Testing page&lt;/p&gt;
 </span></span><span style="display:flex;"><span>&lt;/body&gt;&lt;/html&gt;
 </span></span></code></pre></div><h2 id="test-for-css">Test for CSS</h2>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-css" data-lang="css"><span style="display:flex;"><span><span style="color:#0f0">/*
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#000;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-css" data-lang="css"><span style="display:flex;"><span><span style="color:#0f0">/*
 </span></span></span><span style="display:flex;"><span><span style="color:#0f0">Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span></span><span style="display:flex;"><span><span style="color:#0f0">*/</span>
 </span></span><span style="display:flex;"><span>.hljs {
@@ -673,8 +748,77 @@ Monokai style - ported by Luigi Maselli - http://grigio.org
 </span></span><span style="display:flex;"><span>  <span style="color:#f00">color</span>: <span style="color:#f00">white</span>;
 </span></span><span style="display:flex;"><span>}
 </span></span></code></pre></div>
+    <div class="pre-next">
+        
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/test-tex/">&lt;&lt; Test Tex</a>
+        
+        
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/test-cjk/">Test CJK >></a>
+        
+    </div>
+    </div>
+
+    
+
+    
+
 </article>
+
+
+    <footer class="site-footer">
+  <p>&copy; 2022-2026 · 
+    <span id="site-running-yd"></span>
+  </p>
+</footer>
+
+<script>
+  (function () {
+    
+    const start = new Date(2022, 4, 2); 
+
+    
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    
+    let anniversary = new Date(today.getFullYear(), start.getMonth(), start.getDate());
+
+    
+    if (anniversary > today) {
+      anniversary = new Date(today.getFullYear() - 1, start.getMonth(), start.getDate());
+    }
+
+    
+    const years = anniversary.getFullYear() - start.getFullYear();
+
+    
+    const days = Math.floor((today - anniversary) / 86400000);
+
+    
+    document.getElementById('site-running-yd').textContent = `${years} 年 ${days} 天`;
+  })();
+</script>
+
+
+<script src="https://immmmm.com/view-image.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  
+  if (window.ViewImage) {
+    ViewImage.init(
+      '.gallery-photo img, img.zoomable, .article_inside img:not(.blobcatand):not(.emoji), .article2_inside img:not(.blobcatand):not(.emoji)'
+    );
+  }
+});
+</script>
+
 
             </div>
         </main>
     </body></html>
+
+
+<script src="https://cdn.jsdelivr.net/gh/ZhaoUncle/image@main/static/mouse-click.js"></script>
+<canvas id="mouseClickCanvas" style="position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none;"></canvas>
+
+

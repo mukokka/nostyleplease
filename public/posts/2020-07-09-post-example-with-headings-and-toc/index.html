@@ -1,5 +1,18 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+<html lang="zh-CN"><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -19,55 +32,180 @@ Mauris viverra dictum ultricies. Vestibulum quis ipsum euismod, facilisis metus 
     
   </title>
 
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+  {  
+  <link rel="stylesheet" href="/css/main.min.b161a3814ea2c60b94a79f7ca121920e468bc2909569c37f166565df3dc6d9bc95c6190b467a72ca256d618cf8611d0e3d2146c59a3486d3d56fe98d0a9796ad.css" integrity="sha512-sWGjgU6ixguUp598oSGSDkaLwpCVacN/FmVl3z3G2byVxhkLRnpyyiVtYYz4YR0OPSFGxZo0htPVb&#43;mNCpeWrQ==" />
+  
 
-  <link rel="shortcut icon" type="image/x-icon" href="/" />
-  
-  
-  
-  <link rel="stylesheet" href="/css/main.d17ba0a953da041c28e9e276671c2dfbec283d9438987dbb83ffee8584e36afae20a0277cbdd311822cae8c676659209ca3a1e49c700dd5be1f8e1c0c56fc41a.css" integrity="sha512-0XugqVPaBBwo6eJ2Zxwt&#43;&#43;woPZQ4mH27g//uhYTjavriCgJ3y90xGCLK6MZ2ZZIJyjoeSccA3Vvh&#43;OHAxW/EGg==" />
-  
-</head>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&family=Noto+Serif+SC&display=swap" rel="stylesheet"><body a="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR&family=Noto+Serif+SC&display=swap" rel="stylesheet">
+ 
+</head><body a="dark">
         <main class="page-content" aria-label="Content">
             <div class="w">
                 <div class="post-meta">
-                    <p><a href="http://localhost:1313/">首页</a> | <a href="http://localhost:1313/about">关于</a> | <a href="http://localhost:1313/posts">归档</a> | <a href="http://localhost:1313/friends">友邻</a> | <a href="http://localhost:1313/others">其他</a> | <a href="index.xml">RSS</a></p>
+                    <p><a href="http://localhost:1313/">首页</a></p> 
+                    <p><a href="http://localhost:1313/about">关于</a></p> 
+                    <p><a href="http://localhost:1313/posts">归档</a></p> 
+                    <p><a href="http://localhost:1313/friends/">友邻</a></p> 
+                    <p><a href="http://localhost:1313/categories/">标签</a></p>
                 </div>
 
+
+<script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+    <button id="back-to-top">
+    <img src="/images/f8ce4d5d.gif" alt="Back to top" />
+    </button>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("back-to-top").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    });
+    </script>
+
+
 <article>
+    <div class="article_inside">
     <h1>headings and toc</h1>
+
+    <div class="post-categories-inarticle">
+        
+    </div>
 
     <div class="postmeta">
         <p>
-            <time datetime="2020-07-09 00:00:00 &#43;0800 &#43;0800">
+            <time datetime="2020-07-09T00:00:00&#43;08:00">
                 2020-07-09
             </time>
             • 约498字
         </p>
     </div>
 
-    
+    <div style="position: fixed; right:3px; max-width:400px; overflow:auto; top: 100px; width: 12vw; bottom:50px; font-size: 90%;">
+        
+
+
+
+
+
+  <div class="post-toc" id="post-toc">
+    <aside>
+      
+      
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#table-of-contents">Table of contents</a></li>
+    <li><a href="#the-start">The start</a></li>
+    <li><a href="#the-middle">The middle</a></li>
+    <li><a href="#the-end">The end</a></li>
+  </ul>
+</nav>
+    </aside>
+    <a href="#" id="toc-toggle"></a>
+  </div>
+
+
+    </div>
     <p>Mauris viverra dictum ultricies. Vestibulum quis ipsum euismod, facilisis metus sed, varius ipsum. Donec scelerisque lacus libero, eu dignissim sem venenatis at. Nunc a egestas tortor, sed feugiat leo.</p>
 <h2 id="table-of-contents">Table of contents</h2>
 <ul>
-<li><a href="#table-of-contents">Table of contents</a></li>
-<li><a href="#the-start">The start</a></li>
-<li><a href="#the-middle">The middle</a></li>
-<li><a href="#the-end">The end</a></li>
+<li><a href="/posts/2020-07-09-post-example-with-headings-and-toc/#table-of-contents">Table of contents</a></li>
+<li><a href="/posts/2020-07-09-post-example-with-headings-and-toc/#the-start">The start</a></li>
+<li><a href="/posts/2020-07-09-post-example-with-headings-and-toc/#the-middle">The middle</a></li>
+<li><a href="/posts/2020-07-09-post-example-with-headings-and-toc/#the-end">The end</a></li>
 </ul>
 <p>Mauris viverra dictum ultricies. Vestibulum quis ipsum euismod, facilisis metus sed, varius ipsum. Donec scelerisque lacus libero, eu dignissim sem venenatis at. Nunc a egestas tortor, sed feugiat leo. Vestibulum porta tincidunt tellus, vitae ornare tortor. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Sed nunc neque, tempor in iaculis non, faucibus et metus. Etiam id nisl ut lorem gravida euismod.</p>
-<h2 id="the-startthe-start"><a href="#the-start">The start</a></h2>
+<h2 id="the-start"><a href="/posts/2020-07-09-post-example-with-headings-and-toc/#the-start">The start</a></h2>
 <p>Fusce non velit cursus ligula mattis convallis vel at metus. Sed pharetra tellus massa, non elementum eros vulputate non. Suspendisse potenti. Quisque arcu felis, laoreet vel accumsan sit amet, fermentum at nunc. Sed massa quam, auctor in eros quis, porttitor tincidunt orci. Nulla convallis id sapien ornare viverra. Cras nec est lacinia ligula porta tincidunt. Nam a est eget ligula pellentesque posuere. Maecenas quis enim ac risus accumsan scelerisque. Aliquam vitae libero sapien. Etiam convallis, metus nec suscipit condimentum, quam massa congue velit, sit amet sollicitudin nisi tortor a lectus. Cras a arcu enim. Suspendisse hendrerit euismod est ac gravida. Donec vitae elit tristique, suscipit eros at, aliquam augue. In ac faucibus dui. Sed tempor lacus tristique elit sagittis, vitae tempor massa convallis.</p>
-<h2 id="the-middlethe-middle"><a href="#the-middle">The middle</a></h2>
+<h2 id="the-middle"><a href="/posts/2020-07-09-post-example-with-headings-and-toc/#the-middle">The middle</a></h2>
 <p>Proin quis velit et eros auctor laoreet. Aenean eget nibh odio. Suspendisse mollis enim pretium, fermentum urna vitae, egestas purus. Donec convallis tincidunt purus, scelerisque fermentum eros sagittis vel. Aliquam ac aliquet risus, tempus iaculis est. Fusce molestie mauris non interdum hendrerit. Curabitur ullamcorper, eros vitae interdum volutpat, lacus magna lacinia turpis, at accumsan dui tortor vel lectus. Aenean risus massa, semper non lectus rutrum, facilisis imperdiet mi. Praesent sed quam quis purus auctor ornare et sed augue. Vestibulum non quam quis ligula luctus placerat sed sit amet erat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Fusce auctor, sem eu volutpat dignissim, turpis nibh malesuada arcu, in consequat elit mauris quis sem. Nam tristique sit amet enim vel accumsan. Sed id nibh commodo, dictum sem id, semper quam.</p>
 <h2 id="the-end">The end</h2>
 <p>Donec ex lectus, tempus non lacinia quis, pretium non ipsum. Praesent est nunc, rutrum vel tellus eu, tristique laoreet purus. In rutrum orci sit amet ex ornare, sit amet finibus lacus laoreet. Etiam ac facilisis purus, eget porttitor odio. Suspendisse tempus dolor nec risus sodales posuere. Proin dui dui, mollis a consectetur molestie, lobortis vitae tellus. Vivamus at purus sed urna sollicitudin mattis. Mauris lacinia libero in lobortis pulvinar. Nullam sit amet condimentum justo. Donec orci justo, pharetra ut dolor non, interdum finibus orci. Proin vitae ante a dui sodales commodo ac id elit. Nunc vel accumsan nunc, sit amet congue nunc. Aliquam in lacinia velit. Integer lobortis luctus eros, in fermentum metus aliquet a. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
 
+    <div class="pre-next">
+        
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2020-07-09-post-example-with-hr/">&lt;&lt; hr</a>
+        
+        
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2022-06-04/">不做一颗螺丝钉 >></a>
+        
+    </div>
+    </div>
+
+    
+
+    
+
 </article>
+
+
+    <footer class="site-footer">
+  <p>&copy; 2022-2026 · 
+    <span id="site-running-yd"></span>
+  </p>
+</footer>
+
+<script>
+  (function () {
+    
+    const start = new Date(2022, 4, 2); 
+
+    
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    
+    let anniversary = new Date(today.getFullYear(), start.getMonth(), start.getDate());
+
+    
+    if (anniversary > today) {
+      anniversary = new Date(today.getFullYear() - 1, start.getMonth(), start.getDate());
+    }
+
+    
+    const years = anniversary.getFullYear() - start.getFullYear();
+
+    
+    const days = Math.floor((today - anniversary) / 86400000);
+
+    
+    document.getElementById('site-running-yd').textContent = `${years} 年 ${days} 天`;
+  })();
+</script>
+
+
+<script src="https://immmmm.com/view-image.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  
+  if (window.ViewImage) {
+    ViewImage.init(
+      '.gallery-photo img, img.zoomable, .article_inside img:not(.blobcatand):not(.emoji), .article2_inside img:not(.blobcatand):not(.emoji)'
+    );
+  }
+});
+</script>
+
 
             </div>
         </main>
     </body></html>
+
+
+<script src="https://cdn.jsdelivr.net/gh/ZhaoUncle/image@main/static/mouse-click.js"></script>
+<canvas id="mouseClickCanvas" style="position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none;"></canvas>
+
+
