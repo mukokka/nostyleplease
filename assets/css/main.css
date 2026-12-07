@@ -1,0 +1,1624 @@
+@charset "UTF-8";
+body[a=dark] {
+  background-color: #fdfaf6;
+  color: #381a14;
+}
+body[a=dark] a {
+  color: #832e54;
+}
+body[a=dark] a:visited {
+  color: #832e54;
+}
+body[a=dark] details {
+  border: thin solid #381a14;
+}
+body[a=dark] details summary {
+  color: #381a14;
+}
+body[a=dark] details[open] summary {
+  border-bottom: 1px solid #381a14;
+}
+body[a=dark] pre {
+  background: #fdfaf6;
+}
+body[a=dark] code:not(pre > code) {
+  background-color: #381a14;
+  color: #fdfaf6;
+}
+body[a=dark] *:target {
+  background: transparent;
+  color: #381a14;
+}
+body[a=dark] table, body[a=dark] th, body[a=dark] td {
+  border: thin solid #381a14;
+}
+body[a=dark] .toc {
+  border: thin solid #381a14;
+  padding: 1rem;
+}
+body[a=dark] figcaption {
+  color: #6b7c71;
+}
+
+body[a=light] {
+  background-color: #ffffff;
+  color: #000000;
+}
+body[a=light] a {
+  color: #203968;
+}
+body[a=light] a:visited {
+  color: #203968;
+}
+body[a=light] details {
+  border: thin solid #000000;
+}
+body[a=light] details summary {
+  color: #000000;
+}
+body[a=light] details[open] summary {
+  border-bottom: 1px solid #000000;
+}
+body[a=light] pre {
+  background: #ffffff;
+}
+body[a=light] code:not(pre > code) {
+  background-color: #000000;
+  color: #ffffff;
+}
+body[a=light] *:target {
+  background: transparent;
+  color: #000000;
+}
+body[a=light] table, body[a=light] th, body[a=light] td {
+  border: thin solid #000000;
+}
+body[a=light] .toc {
+  border: thin solid #000000;
+  padding: 1rem;
+}
+body[a=light] figcaption {
+  color: #595959;
+}
+
+@media (prefers-color-scheme: dark) {
+  body[a=auto] {
+    background-color: #fdfaf6;
+    color: #381a14;
+  }
+  body[a=auto] a {
+    color: #832e54;
+  }
+  body[a=auto] a:visited {
+    color: #832e54;
+  }
+  body[a=auto] details {
+    border: thin solid #381a14;
+  }
+  body[a=auto] details summary {
+    color: #381a14;
+  }
+  body[a=auto] details[open] summary {
+    border-bottom: 1px solid #381a14;
+  }
+  body[a=auto] pre {
+    background: #fdfaf6;
+  }
+  body[a=auto] code:not(pre > code) {
+    background-color: #381a14;
+    color: #fdfaf6;
+  }
+  body[a=auto] *:target {
+    background: transparent;
+    color: #381a14;
+  }
+  body[a=auto] table, body[a=auto] th, body[a=auto] td {
+    border: thin solid #381a14;
+  }
+  body[a=auto] .toc {
+    border: thin solid #381a14;
+    padding: 1rem;
+  }
+  body[a=auto] figcaption {
+    color: #6b7c71;
+  }
+}
+@media (prefers-color-scheme: light) {
+  body[a=auto] {
+    background-color: #ffffff;
+    color: #000000;
+  }
+  body[a=auto] a {
+    color: #203968;
+  }
+  body[a=auto] a:visited {
+    color: #203968;
+  }
+  body[a=auto] details {
+    border: thin solid #000000;
+  }
+  body[a=auto] details summary {
+    color: #000000;
+  }
+  body[a=auto] details[open] summary {
+    border-bottom: 1px solid #000000;
+  }
+  body[a=auto] pre {
+    background: #ffffff;
+  }
+  body[a=auto] code:not(pre > code) {
+    background-color: #000000;
+    color: #ffffff;
+  }
+  body[a=auto] *:target {
+    background: transparent;
+    color: #000000;
+  }
+  body[a=auto] table, body[a=auto] th, body[a=auto] td {
+    border: thin solid #000000;
+  }
+  body[a=auto] .toc {
+    border: thin solid #000000;
+    padding: 1rem;
+  }
+  body[a=auto] figcaption {
+    color: #595959;
+  }
+}
+html {
+  height: 100%;
+}
+
+@font-face {
+  font-family: "handwriting";
+  src: url("/fonts/YeZiGongChangXiaoShiTou-2.ttf") format("opentype");
+}
+@font-face {
+  font-family: "blockquote";
+  src: url("/fonts/YeZiGongChangXiaoShiTou-2.ttf") format("opentype");
+}
+@font-face {
+  font-family: "pixel";
+  src: url("/fonts/HYPixel11pxU-2.ttf") format("opentype");
+}
+@font-face {
+  font-family: "pixel2";
+  src: url("/fonts/LanaPixel.ttf") format("opentype");
+}
+body {
+  font-family: "pixel", "pixel2", "handwriting", "Noto Serif SC", "Noto Serif KR", sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0;
+  min-height: 100%;
+  overflow-wrap: break-word;
+}
+
+body[a=dark] {
+  background-image: url("/images/v752-ning-21b.jpg"); /* 背景图路径 */
+  background-repeat: repeat; /* 重复平铺 */
+  background-size: 1500px auto; /* 控制单个图案大小 */
+  background-position: top left;
+  background-color: rgba(223, 240, 253, 0); /* 背景底色，防止图片透明 */
+  background-attachment: fixed;
+  /*
+  background: 
+    网格效果
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 10px,
+      rgba(255, 255, 255, 0.1) 10px,
+      rgba(255, 255, 255, 0.1) 20px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 10px,
+      rgba(255, 255, 255, 0.1) 10px,
+      rgba(255, 255, 255, 0.1) 20px
+    ),
+    现有的背景效果 
+    linear-gradient(#f5e2a4 50%, rgba(255,255,255,0) 0) 0 0,
+    radial-gradient(circle closest-side, #fae8af 53%, rgba(255,255,255,0) 0) 0 0,
+    radial-gradient(circle closest-side, #fade96 50%, rgba(255,255,255,0) 0) 60px 0 rgb(150, 207, 138);
+  background-size: 120px 220px;
+  background-repeat: repeat, repeat, repeat-x, repeat-x, repeat-x;
+  */
+}
+
+/* 手机端背景优化 */
+@media (max-width: 768px) {
+  body {
+    background-image: url("/images/v752-ning-21b-2.jpg") !important; /* 背景图路径 */
+    background-size: 1000px auto !important; /* 缩小图案 */
+    background-position: top left !important; /* 居中，不偏 */
+    background-repeat: no-repeat !important; /* 更自然地拼接 */
+    background-attachment: fixed !important;
+  }
+}
+body[a=light] {
+  background-image: url("/images/flowertile.png"); /* 背景图路径 */
+  background-repeat: repeat; /* 重复平铺 */
+  background-size: auto; /* 原始大小，不缩放 */
+  background-attachment: fixed; /* 页面滚动时背景不动（可选） */
+  background-color: rgba(223, 240, 253, 0.7058823529); /* 背景底色，防止图片透明 */
+}
+
+h1 {
+  font-size: 1.5rem; /* 标题大小 */
+}
+
+/* 依次递减的标题层级 */
+h2 {
+  font-size: 1.25rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+}
+
+h2, h3, h4, h5, h6 {
+  margin-top: 1.5rem;
+}
+
+p {
+  margin: 1rem 0;
+}
+
+li {
+  margin: 0.4rem 0;
+}
+
+a {
+  text-decoration: none;
+  text-shadow: rgba(236, 217, 111, 0.7490196078) 2px 2px 5px;
+}
+
+a:hover {
+  font-weight: bold; /* 确保文本加粗 */
+  text-shadow: rgba(236, 218, 111, 0.5529411765) 0px 0px 10px;
+}
+
+hr {
+  border: none; /* 去掉默认线 */
+  height: 35px; /* 根据水滴图片高度可调 */
+  margin-left: 15px;
+  margin-right: 15px;
+  background-image: url("/images/divider12.png"); /* ← 换成你的路径 */
+  background-repeat: no-repeat; /* 水平平铺 */
+  background-position: center;
+  background-size: contain; /* 保持原图比例 */
+}
+
+pre {
+  padding: 1em;
+  overflow-x: auto; /* Fix pre content overflowing parent without scroll bar */
+}
+
+table {
+  width: 100%;
+}
+
+table, th, td {
+  border-collapse: collapse;
+  padding: 0.4rem;
+}
+
+code {
+  text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+code:not(pre > code) {
+  padding: 0.1em 0.2em;
+  font-size: 90%;
+}
+
+code.has-jax {
+  -webkit-font-smoothing: antialiased;
+  background: inherit !important;
+  border: none !important;
+  font-size: 100%;
+}
+
+blockquote {
+  font-family: "pixel2", "handwriting", "Noto Serif SC", "Noto Serif KR", sans-serif;
+  background-color: rgba(247, 242, 212, 0.5058823529);
+  background-image: linear-gradient(0deg, rgba(245, 185, 106, 0.479) 1px, transparent 1px), linear-gradient(90deg, rgba(245, 185, 106, 0) 1px, transparent 1px);
+  background-size: 25px 25px; /* 网格间距 */
+  border-left: 0px solid rgba(245, 185, 106, 0.8705882353);
+  margin: 20px 0;
+  padding: 5px 20px;
+  font-style: normal;
+  color: #203968;
+  border-radius: 6px;
+  box-shadow: 5px 5px 0px rgba(112, 87, 22, 0.2666666667);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 2px 2px 4px rgba(18, 33, 53, 0.7764705882);
+}
+
+figcaption {
+  text-align: center;
+  opacity: 0.5;
+}
+
+details {
+  padding: 1rem;
+}
+
+details summary {
+  text-decoration: none;
+}
+
+details[open] summary {
+  margin-bottom: 0.5em;
+  padding-bottom: 0.5em;
+}
+
+/* 设置 post-meta 中超链接的默认颜色 */
+.post-meta {
+  display: flex;
+  flex-wrap: wrap; /* 自动换行 */
+  justify-content: center; /* 居中对齐 */
+  column-gap: 15px; /* 按钮之间左右距离 */
+  row-gap: 0px; /* 自动换行后上下距离 */
+  background: rgba(255, 255, 255, 0);
+  margin-bottom: 20px;
+  margin-top: 10px;
+  border: 0px dashed #689721; /* 边框 */
+  box-shadow: 0px 0px 0px rgba(58, 101, 71, 0.3764705882); /* 柔和阴影 */
+  border-radius: 10px;
+}
+
+.post-meta p {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.post-meta a {
+  text-shadow: none;
+  display: inline-block;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.8078431373);
+  box-shadow: 2px 2px 2px rgba(51, 120, 189, 0.3764705882);
+  padding: 6px 10px;
+  border: 2px dashed #262848;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  margin-top: 6px;
+  margin-left: 5px;
+  margin-right: 5px;
+  transition: all 0.2s;
+}
+
+.post-meta > *:nth-child(1) a {
+  transform: rotate(-3deg) translateY(-4px) !important;
+  background-image: url("/images/paper-texture-square-1000-y.png"); /* 背景图路径 */
+  background-size: 500px auto !important; /* 缩小图案 */
+  background-position: center !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.post-meta > *:nth-child(2) a {
+  transform: rotate(2deg) translateY(6px) !important;
+  background-image: url("/images/paper-texture-square-1000-y.png"); /* 背景图路径 */
+  background-size: 500px auto !important; /* 缩小图案 */
+  background-position: left !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.post-meta > *:nth-child(3) a {
+  transform: rotate(-1deg) translateY(3px) !important;
+  background-image: url("/images/paper-texture-square-1000-y.png"); /* 背景图路径 */
+  background-size: 500px auto !important; /* 缩小图案 */
+  background-position: right !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.post-meta > *:nth-child(4) a {
+  transform: rotate(3deg) translateY(-5px) !important;
+  background-image: url("/images/paper-texture-square-1000-y.png"); /* 背景图路径 */
+  background-size: 500px auto !important; /* 缩小图案 */
+  background-position: top center !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.post-meta > *:nth-child(5) a {
+  transform: rotate(-2deg) translateY(5px) !important;
+  background-image: url("/images/paper-texture-square-1000-y.png"); /* 背景图路径 */
+  background-size: 500px auto !important; /* 缩小图案 */
+  background-position: top left !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.post-meta > *:nth-child(6) a {
+  transform: rotate(1.5deg) translateY(-3px) !important;
+  background-image: url("/images/paper-texture-square-1000-y.png"); /* 背景图路径 */
+  background-size: 500px auto !important; /* 缩小图案 */
+  background-position: top right !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.post-meta a:hover {
+  transform: translateY(-2px);
+}
+
+.post-meta a:hover::before {
+  transform: rotate(360deg) scale(1.05);
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1.2);
+}
+
+.post-meta a::before {
+  content: "";
+  display: inline-block;
+  margin-right: 6px;
+  width: 14px;
+  height: 14px;
+  background-image: url("/images/demigirl.png"); /* 替换成你的小花图 */
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: rotate(350deg);
+  opacity: 0.9;
+  vertical-align: middle;
+}
+
+.w {
+  box-sizing: border-box; /* 让 padding 计入总宽度，避免页与页出现 2rem 差 */
+  width: 100%; /* 占满父容器，再用 max-width 卡住 */
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.toc {
+  padding: 1rem;
+}
+
+.paper-notes {
+  flex-direction: column; /* 改为上下排列 */
+}
+
+/* 设置两栏布局 */
+.two-column-layout {
+  display: flex;
+  gap: 20px; /* 两栏之间的间距 */
+  margin-top: 20px;
+}
+
+/* 手机端（小屏幕）自动改为上下布局 */
+@media (max-width: 768px) {
+  .two-column-layout {
+    flex-direction: column; /* 改为上下排列 */
+    gap: 12px; /* 缩小间距 */
+    margin-top: 10px;
+  }
+  .two-column-layout .note {
+    order: 1; /* 如果你想菜单在下方可以改成1或2 */
+  }
+  .two-column-layout .paper-notes {
+    order: 2;
+  }
+}
+/* 手机端：导航横向排列 */
+@media (max-width: 768px) {
+  .two-column-layout .note {
+    display: flex;
+    flex-wrap: wrap; /* 自动换行 */
+    justify-content: center; /* 居中对齐 */
+    gap: 10px; /* 按钮之间留点距离 */
+    padding: 10px;
+    border: 0px dashed #689721 !important; /* 边框 */
+    box-shadow: 0px 0px 0px rgba(58, 101, 71, 0.3764705882) !important; /* 柔和阴影 */
+  }
+  .two-column-layout .note p {
+    margin: 0;
+  }
+  .two-column-layout .note a {
+    margin-bottom: 6px;
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.8078431373);
+    color: #215697;
+    border: 0px solid #13417e;
+    font-weight: 600;
+    font-size: 0.95rem;
+    box-shadow: 2px 2px 0 rgba(189, 92, 51, 0.3764705882);
+    transition: all 0.2s;
+  }
+  .two-column-layout .note a:hover {
+    transform: translateY(-2px);
+  }
+  .note > *:nth-child(1) a {
+    transform: rotate(-3deg) translateY(-4px) !important;
+  }
+  /* 第2个按钮 */
+  .note > *:nth-child(2) a {
+    transform: rotate(2deg) translateY(6px) !important;
+  }
+  /* 第3个按钮 */
+  .note > *:nth-child(3) a {
+    transform: rotate(-1deg) translateY(3px) !important;
+  }
+  /* 第4个按钮 */
+  .note > *:nth-child(4) a {
+    transform: rotate(3deg) translateY(-5px) !important;
+  }
+  /* 第5个按钮 */
+  .note > *:nth-child(5) a {
+    transform: rotate(-2deg) translateY(5px) !important;
+  }
+  /* 第6个按钮 */
+  .note > *:nth-child(6) a {
+    transform: rotate(1.5deg) translateY(-3px) !important;
+  }
+}
+.two-column-layout .note {
+  flex: 0 0 130px;
+  background-color: rgba(188, 34, 34, 0); /* 背景颜色 */
+  padding: 50px 0px 5px 20px; /* 上 右 下 左内边距 */
+  border-radius: 10px; /* 圆角 */
+  border: 0px solid #a25d41; /* 边框 */
+  box-shadow: 0px 0px 0px rgba(136, 64, 50, 0.3921568627); /* 柔和阴影 */
+  margin-top: 0px;
+}
+
+.two-column-layout .paper-notes {
+  background-color: rgba(188, 34, 34, 0); /* 背景颜色 */
+  flex: 1; /* note 栏的宽度 */
+}
+
+.note a {
+  text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.6941176471) !important;
+  margin-top: 5px;
+  margin-bottom: 6px;
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 17px 19px 14px 17px;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.6196078431);
+  color: #215697;
+  border: 0px solid #13417e;
+  font-weight: 600;
+  font-size: 0.95rem;
+  box-shadow: 2px 2px 2px rgba(189, 92, 51, 0.3764705882);
+  transition: all 0.2s;
+}
+
+.note a::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  background-image: url("/images/demigirl.png"); /* 替换为你的图标 */
+  transform: rotate(350deg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+}
+
+.note a:hover::before {
+  transform: rotate(360deg) scale(1.05);
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1.2);
+}
+
+/* 第1个按钮 */
+.note > *:nth-child(1) a {
+  transform: rotate(-3deg) translateX(-4px);
+  background-image: url("/images/colorful-watercolor-brush-strokes.jpg"); /* 背景图路径 */
+  background-size: 300px auto !important; /* 缩小图案 */
+  background-position: center !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+/* 给第 1 个菜单项添加动画 */
+.note > *:nth-child(1) a {
+  animation: floaty 8s ease-in-out infinite;
+  display: inline-block; /* 必要，不然 transform 无效 */
+}
+
+/* 🌟 小幅度晃动关键帧，可以自己调 */
+@keyframes floaty {
+  0% {
+    transform: rotate(3deg) translateY(-4px);
+  }
+  40% {
+    transform: rotate(12deg) translateY(3px);
+  }
+  100% {
+    transform: rotate(3deg) translateY(-4px);
+  }
+}
+/* 第2个按钮 */
+.note > *:nth-child(2) a {
+  transform: rotate(2deg) translateX(6px);
+  background-image: url("/images/colorful-watercolor-brush-strokes.jpg"); /* 背景图路径 */
+  background-size: 300px auto !important; /* 缩小图案 */
+  background-position: left !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.note > *:nth-child(2) a {
+  animation: floaty2 15s ease-in-out infinite;
+  display: inline-block; /* 必要，不然 transform 无效 */
+}
+
+/* 🌟 小幅度晃动关键帧，可以自己调 */
+@keyframes floaty2 {
+  0% {
+    transform: rotate(-2deg) translateY(3px);
+  }
+  60% {
+    transform: rotate(-10deg) translateY(-4px);
+  }
+  100% {
+    transform: rotate(-2deg) translateY(3px);
+  }
+}
+/* 第3个按钮 */
+.note > *:nth-child(3) a {
+  transform: rotate(-1deg) translateX(3px);
+  background-image: url("/images/colorful-watercolor-brush-strokes.jpg"); /* 背景图路径 */
+  background-size: 280px auto !important; /* 缩小图案 */
+  background-position: right !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.note > *:nth-child(3) a {
+  animation: floaty3 10s ease-in-out infinite;
+  display: inline-block; /* 必要，不然 transform 无效 */
+}
+
+/* 🌟 小幅度晃动关键帧，可以自己调 */
+@keyframes floaty3 {
+  0% {
+    transform: rotate(-5deg) translateY(4px);
+  }
+  35% {
+    transform: rotate(6deg) translateY(-3px);
+  }
+  100% {
+    transform: rotate(-5deg) translateY(4px);
+  }
+}
+/* 第4个按钮 */
+.note > *:nth-child(4) a {
+  transform: rotate(3deg) translateX(-5px);
+  background-image: url("/images/colorful-watercolor-brush-strokes.jpg"); /* 背景图路径 */
+  background-size: 310px auto !important; /* 缩小图案 */
+  background-position: top center !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.note > *:nth-child(4) a {
+  animation: floaty4 12s ease-in-out infinite;
+  display: inline-block; /* 必要，不然 transform 无效 */
+}
+
+/* 🌟 小幅度晃动关键帧，可以自己调 */
+@keyframes floaty4 {
+  0% {
+    transform: rotate(2deg) translateY(2px);
+  }
+  60% {
+    transform: rotate(-8deg) translateY(-7px);
+  }
+  100% {
+    transform: rotate(2deg) translateY(2px);
+  }
+}
+/* 第5个按钮 */
+.note > *:nth-child(5) a {
+  transform: rotate(-2deg) translateX(4px);
+  background-image: url("/images/colorful-watercolor-brush-strokes.jpg"); /* 背景图路径 */
+  background-size: 300px auto !important; /* 缩小图案 */
+  background-position: top left !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.note > *:nth-child(5) a {
+  animation: floaty5 10s ease-in-out infinite;
+  display: inline-block; /* 必要，不然 transform 无效 */
+}
+
+/* 🌟 小幅度晃动关键帧，可以自己调 */
+@keyframes floaty5 {
+  0% {
+    transform: rotate(-10deg) translateY(2px);
+  }
+  55% {
+    transform: rotate(2deg) translateY(-8px);
+  }
+  100% {
+    transform: rotate(-10deg) translateY(2px);
+  }
+}
+/* 第6个按钮 */
+.note > *:nth-child(6) a {
+  transform: rotate(1.5deg) translateX(-3px);
+  background-image: url("/images/colorful-watercolor-brush-strokes.jpg"); /* 背景图路径 */
+  background-size: 300px auto !important; /* 缩小图案 */
+  background-position: top right !important; /* 居中，不偏 */
+  background-repeat: no-repeat !important; /* 更自然地拼接 */
+  background-attachment: fixed;
+}
+
+.note > *:nth-child(6) a {
+  animation: floaty4 9s ease-in-out infinite;
+  display: inline-block; /* 必要，不然 transform 无效 */
+}
+
+/* 🌟 小幅度晃动关键帧，可以自己调 */
+@keyframes floaty6 {
+  0% {
+    transform: rotate(4deg) translateY(5px);
+  }
+  65% {
+    transform: rotate(-2deg) translateY(9px);
+  }
+  100% {
+    transform: rotate(4deg) translateY(5px);
+  }
+}
+.note > *:nth-child(1) a:hover {
+  transform: rotate(3deg) scale(1.05);
+}
+
+.note > *:nth-child(2) a:hover {
+  transform: rotate(-4deg) scale(1.05);
+}
+
+.note > *:nth-child(3) a:hover {
+  transform: rotate(2deg) scale(1.05);
+}
+
+.note > *:nth-child(4) a:hover {
+  transform: rotate(-5deg) scale(1.05);
+}
+
+.note > *:nth-child(5) a:hover {
+  transform: rotate(5deg) scale(1.05);
+}
+
+.note > *:nth-child(6) a:hover {
+  transform: rotate(-4deg) scale(1.05);
+}
+
+/* 爱心便签盒子 */
+.two-column-layout .heart-note {
+  position: relative;
+  width: 520px;
+  aspect-ratio: 600/606;
+  background-image: url("/images/2-lighter-cut.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 360px; /* 让整张爱心完整显示，不被拉伸 */
+  margin-top: -60px;
+  margin-left: -60px;
+  filter: drop-shadow(2px 2px 2px rgba(189, 92, 51, 0.3764705882)); /* ❤️ 阴影 */
+  transform: rotate(3deg);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); /* ⭐⭐ 丝滑动画 */
+  transform-origin: center center; /* ⭐ 避免旋转抖动 */
+}
+
+.two-column-layout .heart-note:hover {
+  transform: rotate(-6deg) scale(1.05);
+}
+
+/* 给第 1 个菜单项添加动画 */
+.two-column-layout .heart-note {
+  animation: floatyheart 7s ease-in-out infinite;
+  display: inline-block; /* 必要，不然 transform 无效 */
+}
+
+/* 🌟 小幅度晃动关键帧，可以自己调 */
+@keyframes floatyheart {
+  0% {
+    transform: rotate(-2deg) translateY(0px);
+  }
+  40% {
+    transform: rotate(2deg) translateY(0px);
+  }
+  100% {
+    transform: rotate(-2deg) translateY(0px);
+  }
+}
+.two-column-layout .status-note {
+  position: absolute;
+  width: 520px;
+  aspect-ratio: 1916/723;
+  background-image: url("/images/white_torn_paper_cut.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 400px; /* 让整张爱心完整显示，不被拉伸 */
+  margin: -170px 20px; /*上下 左右*/
+  filter: drop-shadow(2px 2px 2px rgba(189, 92, 51, 0.3764705882)); /* ❤️ 阴影 */
+  transform: rotate(-3deg);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1); /* ⭐⭐ 丝滑动画 */
+  transform-origin: center center; /* ⭐ 避免旋转抖动 */
+}
+
+.two-column-layout .status-note:hover {
+  transform: rotate(4deg) scale(1.05);
+}
+
+/* 适配小屏：宽度缩小一点 */
+@media (max-width: 768px) {
+  .two-column-layout .heart-note {
+    margin-top: -80px;
+  }
+}
+.two-column-layout .heart-note-content {
+  background-color: rgba(252, 198, 179, 0); /* 背景颜色 */
+  padding: 120px 0px 10px 120px; /* 上 右 下 左内边距 */
+  border-radius: 0px; /* 圆角 */
+  border: 0px solid #a25d41; /* 边框 */
+  box-shadow: 0px 0px 0px rgba(136, 64, 50, 0.3921568627); /* 柔和阴影 */
+  transform: rotate(2deg);
+}
+
+/* 给第 1 个菜单项添加动画 */
+.two-column-layout .status-note {
+  animation: floatystatus 10s ease-in-out infinite;
+  display: inline-block; /* 必要，不然 transform 无效 */
+}
+
+/* 🌟 小幅度晃动关键帧，可以自己调 */
+@keyframes floatystatus {
+  0% {
+    transform: rotate(0deg) translateX(-500px) translateY(450px);
+  }
+  40% {
+    transform: rotate(2deg) translateX(-500px) translateY(460px);
+  }
+  100% {
+    transform: rotate(0deg) translateX(-500px) translateY(450px);
+  }
+}
+@media (max-width: 768px) {
+  .two-column-layout .status-note {
+    margin-top: -150px;
+  }
+}
+.two-column-layout .status-note-content {
+  font-family: "pixel2", "Noto Serif SC", "Noto Serif KR", sans-serif;
+  font-size: 17px;
+  background-color: rgba(252, 198, 179, 0); /* 背景颜色 */
+  margin-top: -20px;
+  padding: 0px 30px 0px 50px; /* 上 右 下 左内边距 */
+  border-radius: 0px; /* 圆角 */
+  border: 0px solid #a25d41; /* 边框 */
+  box-shadow: 0px 0px 0px rgba(136, 64, 50, 0.3921568627); /* 柔和阴影 */
+  transform: rotate(0deg);
+}
+
+@media (max-width: 768px) {
+  .two-column-layout .heart-note-content {
+    padding: 120px 0px 10px 120px; /* 上 右 下 左内边距 */
+  }
+}
+.two-column-layout .heart-note-content > ul {
+  margin-right: 20px;
+  margin-left: 10px;
+  background-color: rgba(255, 255, 255, 0); /* 背景颜色 */
+  padding: 20px 10px 10px 20px; /* 上 右 下 左内边距 */
+  border-radius: 10px 35px 35px 35px; /* 圆角 */
+  list-style: none !important; /* 去掉默认圆点 */
+}
+
+.two-column-layout .heart-note-content > ul > ul {
+  list-style: none !important; /* 去掉默认圆点 */
+  padding-left: 22px; /* 留出花的空间 */
+}
+
+.post-item {
+  position: relative;
+  padding-left: 0px; /* 小花占位 */
+}
+
+.post-item::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background-image: url("/images/demigirl.png"); /* 替换为你的图标 */
+  transform: rotate(350deg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+}
+
+.post-item:hover::before {
+  transform: rotate(360deg) scale(1.05);
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1.2);
+}
+
+.post-list-info {
+  display: flex;
+  align-items: center; /* 可选，让日期标题对齐 */
+}
+
+/* 日期胶囊：统一宽度 + 居中 */
+.post-date {
+  flex: 0 0 auto; /* 它自己不拉伸、不挤压 */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.6em; /* 统一宽度，自己调大小 */
+  padding: 2px 0; /* 上下稍微留一点空间 */
+  border-radius: 5px;
+  background: rgba(107, 122, 119, 0.12);
+  font-size: 0.8rem;
+  color: #6b7a77;
+}
+
+/* 手机端适配：布局变为单列 */
+@media (max-width: 768px) {
+  .post-date {
+    margin-right: 10px;
+  }
+}
+.message-board {
+  text-align: center; /* 内容居中 */
+  margin-right: 20px;
+  margin-left: 10px;
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 10px;
+  padding: 10px 20px 5px 0px; /* 上 右 下 左内边距 */
+  list-style: none; /* 去掉默认圆点 */
+}
+
+.message-board ul {
+  list-style: none;
+}
+
+footer {
+  margin-top: auto;
+  padding: 10px;
+  background-color: rgba(51, 51, 51, 0);
+  color: #4f240d;
+  text-align: center;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.site-description {
+  color: #242952; /* 深蓝色 */
+}
+
+strong, b {
+  font-weight: bold; /* 确保文本加粗 */
+}
+
+/* 在全局CSS文件中定义变量 */
+:root {
+  --blur-color-light: #5a2a1a; /* 默认的高斯模糊颜色（亮色模式） */
+  --blur-color-dark: #e8ddd1; /* 暗色模式下的高斯模糊颜色 */
+}
+
+[data-theme=dark] {
+  --blur-color: var(--blur-color-dark);
+}
+
+[data-theme=light] {
+  --blur-color: var(--blur-color-light);
+}
+
+/* styles.css 或 main.scss */
+.post-title {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* 标题和日期之间的间距 */
+  width: 100%;
+  margin-left: 10px;
+}
+
+.post-title a {
+  flex: 1 1 auto; /* 占满剩余空间 */
+  min-width: 0; /* ☆ 防止 flex 子项拒绝收缩，关键！！ */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow: none; /* 取消阴影 */
+  color: #381a14 !important;
+}
+
+.post-title a:hover {
+  font-weight: bold; /* 确保文本加粗 */
+  text-shadow: rgba(222, 203, 29, 0.5529411765) 0px 0px 10px;
+}
+
+.post-categories-inarticle {
+  text-align: left;
+  margin-top: 0px; /* 添加一些顶部间距 */
+  display: block;
+  font-size: 15px; /* 设置字体大小 */
+  margin-left: 0px; /* 添加一些左侧间距 */
+}
+
+.post-categories-inarticle a {
+  text-decoration: none; /* 移除链接下划线 */
+  text-shadow: none;
+  display: inline-block; /* 一行显示一个标签块 */
+}
+
+.post-categories-inarticle a {
+  pointer-events: none;
+  cursor: default;
+  color: inherit; /* 防止主题自动变蓝 */
+  text-decoration: none;
+  color: #020810 !important; /* 设置文字颜色 */
+}
+
+.post-categories-inarticle a::before {
+  content: "#";
+  color: #413d07; /* 设置强调文字颜色 */
+  font-weight: bold; /* 强调 "Categories:" 文字 */
+}
+
+.post-categories {
+  margin-top: 0px; /* 添加一些顶部间距 */
+  display: block;
+  font-size: 0.8em; /* 设置字体大小 */
+  margin-left: 10px; /* 添加一些左侧间距 */
+  margin-top: 4px;
+}
+
+.post-categories strong {
+  font-weight: bold; /* 强调 "Categories:" 文字 */
+  color: #f0e116; /* 设置强调文字颜色 */
+}
+
+.post-categories a {
+  text-decoration: none; /* 移除链接下划线 */
+  text-shadow: none;
+  display: inline-block; /* 一行显示一个标签块 */
+  margin-top: 4px; /* 与标题保持距离 */
+}
+
+.post-categories a {
+  pointer-events: none;
+  cursor: default;
+  color: inherit; /* 防止主题自动变蓝 */
+  text-decoration: none;
+  color: #0e284c !important; /* 设置文字颜色 */
+}
+
+.post-categories a::before {
+  content: "#";
+  color: #413d07; /* 设置强调文字颜色 */
+  font-weight: bold; /* 强调 "Categories:" 文字 */
+}
+
+.post-categories a:hover {
+  color: #0056b3; /* 设置悬停时的链接颜色 */
+  text-shadow: #f3f7d6 0px 0px 10px;
+}
+
+body {
+  cursor: url(/images/puppy.cur), default !important;
+}
+
+a:hover {
+  cursor: url(/images/puppy.cur), pointer !important;
+}
+
+.pre-next {
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px; /* 任选其一或两个都加 */
+}
+
+.pre-next-btn {
+  font-size: 1rem !important;
+  transition: font-size 0.3s ease;
+  /* 添加平滑过渡效果 */
+}
+
+/* 手机端适配：布局变为单列 */
+@media (max-width: 768px) {
+  .pre-next-btn {
+    font-size: 3.5vw;
+  }
+}
+.swiper-container {
+  width: 100%;
+  height: 100%;
+  margin: 2em auto;
+  border-radius: 12px;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background-color: hsla(var(--color-contrast-lower-h), var(--color-contrast-lower-s), var(--color-contrast-lower-l), 0.5);
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.swiper-slide img {
+  margin: 0 !important;
+}
+
+/* 桌面端浮动 TOC */
+.post-toc {
+  border-radius: 12px;
+  padding: 10px 5px;
+  margin: 10px 0;
+  font-size: 0.95rem;
+  border: 2px dashed #262848;
+  border-radius: 20px 24px 23px 27px;
+  box-shadow: 5px 5px 2px rgba(30, 55, 75, 0.3764705882); /* 柔和阴影 */
+  background-image: url("/images/paper-texture-square-1000-y.png"); /* 背景图路径 */
+  background-size: 700px auto !important; /* 缩小图案 */
+  background-position: top center !important; /* 居中，不偏 */
+  background-repeat: repeat !important; /* 更自然地拼接 */
+  background-attachment: scroll;
+}
+
+/* 默认隐藏移动 TOC */
+.post-toc-mobile {
+  display: none;
+}
+
+/* 普通一级目录 */
+.post-toc ul {
+  margin-left: 0rem; /* 改成你想要的 */
+}
+
+.post-toc ul ul {
+  margin-left: -0.75rem; /* 改成你想要的 */
+}
+
+@media only screen and (max-width: 1224px) {
+  .post-toc {
+    display: none;
+  }
+}
+.text-center {
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.page-content {
+  display: flex;
+  justify-content: center;
+}
+
+.page-content article {
+  /*background-color: rgba(255, 214, 206, 0.3); 
+  max-width: 552px;   */
+  border: 2px dashed #262848;
+  padding: 5px 32px 10px 32px;
+  border-radius: 20px 24px 23px 27px;
+  box-shadow: 5px 5px 2px rgba(30, 55, 75, 0.3764705882); /* 柔和阴影 */
+  background-image: url("/images/paper-texture-1000-40-y.png"); /* 背景图路径 */
+  background-size: 700px auto !important; /* 缩小图案 */
+  background-position: top center !important; /* 居中，不偏 */
+  background-repeat: repeat !important; /* 更自然地拼接 */
+  background-attachment: scroll;
+}
+
+.page-content .article_inside {
+  margin-right: 5px;
+  margin-left: 5px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background-color: rgba(255, 255, 255, 0); /* 背景颜色 */
+  border-radius: 12px;
+  padding: 5px 32px 10px 32px;
+}
+
+.page-content .comment_inside {
+  margin-right: 5px;
+  margin-left: 5px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background-color: rgba(255, 255, 255, 0); /* 背景颜色 */
+  border-radius: 12px;
+  padding: 5px 32px 10px 32px;
+}
+
+.article2 {
+  border: 2px dashed #262848;
+  padding: 5px 32px 10px 32px;
+  border-radius: 20px 24px 23px 27px;
+  box-shadow: 5px 5px 2px rgba(30, 55, 75, 0.3764705882); /* 柔和阴影 */
+  background-image: url("/images/paper-texture-1000-40-y.png"); /* 背景图路径 */
+  background-size: 700px auto !important; /* 缩小图案 */
+  background-position: top center !important; /* 居中，不偏 */
+  background-repeat: repeat !important; /* 更自然地拼接 */
+  background-attachment: scroll;
+}
+
+.article2_inside {
+  margin-right: 5px;
+  margin-left: 5px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background-color: rgba(255, 255, 255, 0); /* 背景颜色 */
+  border-radius: 12px;
+  padding: 5px 32px 10px 32px;
+}
+
+/* 📱手机端优化 */
+@media (max-width: 768px) {
+  .page-content article {
+    padding: 10px 6px 10px 6px;
+  }
+  .page-content .article_inside {
+    padding: 5px 12px; /* 内层白底的左右内边距缩小 */
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  .page-content .comment_inside {
+    padding: 5px 12px; /* 内层白底的左右内边距缩小 */
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  .article2 {
+    padding: 10px 6px 10px 6px;
+  }
+  .article2_inside {
+    padding: 5px 12px; /* 内层白底的左右内边距缩小 */
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}
+.page-content ul {
+  list-style: none; /* 去掉默认圆点 */
+  padding-left: 1.6em; /* 保留缩进 */
+}
+
+.page-content ul li {
+  position: relative;
+  padding-left: 0em; /* 给小花留空间 */
+  margin-bottom: 0.4em;
+  line-height: 1.4;
+}
+
+.page-content ul li::before {
+  content: "";
+  position: absolute;
+  left: -1.4em;
+  top: 0.35em;
+  width: 14px;
+  height: 14px;
+  background-image: url("/images/demigirl.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  transform: rotate(350deg);
+  opacity: 0.9;
+}
+
+/* 系统为 dark  */
+@media (prefers-color-scheme: dark) {
+  body .page-content ul li:hover::before {
+    background-image: url("/images/neutrois.png");
+    transform: scale(1.5) rotate(370deg);
+  }
+  body .post-meta a:hover::before {
+    background-image: url("/images/neutrois.png");
+    transform: scale(1.5) rotate(370deg);
+  }
+  body .note a:hover::before {
+    transform: scale(1.5) rotate(370deg);
+    background-image: url("/images/neutrois.png");
+  }
+  body .post-item:hover::before {
+    transform: scale(1.5) rotate(370deg);
+    background-image: url("/images/neutrois.png");
+  }
+}
+.page-content ul li:hover::before {
+  transform: rotate(360deg) scale(1.05);
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1.2);
+}
+
+img.emoji {
+  height: 1.2em; /* 如果需要像毛象一样大，则height和width都设置为1.8em */
+  width: 1.2em;
+  display: inline;
+  margin: 0.15em;
+  vertical-align: -0.2em; /* 表情在文字间对齐可以微调 */
+  border-radius: 0px;
+  transition: transform 0.2s ease, height 0.2s ease, width 0.2s ease;
+  box-shadow: none !important;
+}
+
+img.emoji:hover {
+  height: 2.4em; /* 如果需要像毛象一样大，则height和width都设置为1.8em */
+  width: 2.4em;
+}
+
+.accordion {
+  border: none, !important;
+  background-color: none;
+  transition: all 0.3s ease;
+  padding: 0px;
+}
+
+.accordion[open] summary {
+  background-color: none;
+}
+
+.accordion summary {
+  display: flex;
+  align-items: center;
+}
+
+.accordion summary::marker {
+  display: none;
+}
+
+.accordion summary::before {
+  content: "▸";
+  font-size: 1.5rem; /* 调整这里，比如 1.5rem、2rem 都可以 */
+  margin-right: 0.5rem;
+  color: #343f55;
+  transition: transform 0.3s ease;
+}
+
+.accordion[open] summary::before {
+  transform: rotate(90deg);
+}
+
+/* db-card -------- start */
+.db-card {
+  margin: 1rem 1.5rem;
+  background: var(--color-codebg);
+  border-radius: 7px;
+  box-shadow: 5px 5px 3px 0 rgba(41, 53, 122, 0.3254901961);
+}
+
+.db-card-subject {
+  display: flex;
+  align-items: flex-start;
+  line-height: 1.6;
+  padding: 12px;
+  position: relative;
+}
+
+.dark .db-card {
+  background: var(--color-codebg);
+}
+
+.db-card-content {
+  flex: 1 1 auto;
+}
+
+.db-card-post {
+  width: auto;
+  margin-right: 15px;
+  display: flex;
+  flex: 0 0 auto;
+}
+
+.db-card-title {
+  margin-bottom: 3px;
+  font-size: 15px;
+  color: var(--card-text-color-main);
+  font-weight: bold;
+}
+
+.db-card-title a {
+  text-decoration: none !important;
+}
+
+.db-card-abstract,
+.db-card-comment {
+  font-size: 13px;
+  overflow: auto;
+  max-height: 6rem;
+  color: var(--card-text-color-main);
+}
+
+.db-card-cate {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #c7e1c3;
+}
+[data-theme=dark] .db-card-cate {
+  background: #61835c;
+}
+.db-card-cate {
+  padding: 1px 8px;
+  font-size: small;
+  font-style: italic;
+  border-radius: 0 8px 0 8px;
+  text-transform: capitalize;
+}
+
+.db-card-post img {
+  width: auto;
+  height: 120px !important;
+  border-radius: 4px;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  .db-card {
+    margin: 0.8rem 1rem;
+  }
+  .db-card-comment {
+    display: none;
+  }
+  .db-card-title {
+    font-size: 13px;
+  }
+  .rating {
+    font-size: 12px;
+  }
+  .db-card-abstract,
+  .db-card-comment {
+    font-size: 11px;
+  }
+}
+/* db-card -------- end */
+/* 图片本体：不强制 block，自动适应父容器 */
+.zoomable {
+  border-radius: 12px;
+  box-shadow: 2px 2px 4px rgba(18, 33, 53, 0.7764705882);
+}
+
+/* 每个图片块 inline-block，这样才能并排 */
+.imgwidth-item {
+  display: inline-block;
+  vertical-align: top;
+  margin: 0.2rem;
+  text-align: center;
+}
+
+/* 内部 img 默认 width:100%（继承 imgwidth 的逻辑） */
+.imgwidth-item img {
+  display: inline-block !important; /* 避免主题覆盖成 block */
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 2px 2px 4px rgba(18, 33, 53, 0.7764705882);
+}
+
+.statuscafe-entry {
+  border-radius: 10px;
+  padding: 5px;
+  margin-bottom: 10px;
+  background-color: var(--neodb-card-color);
+}
+
+.statuscafe-username {
+  margin: 0.5em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1em;
+}
+
+.status-meta {
+  margin-left: auto;
+  display: flex;
+  gap: 0.5em;
+}
+
+.statuscafe-content {
+  margin: 0 1em 0.5em 1em;
+  letter-spacing: 0.8px;
+}
+
+.note__item {
+  margin-top: 35px;
+  margin-left: 20px;
+  width: 85%;
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.note__day {
+  padding: 5px;
+  font: 90% "HuiwenMincho", cursive;
+}
+
+.note__list {
+  padding: 8px 12px;
+  line-height: 1.4;
+  font-size: 90%;
+}
+
+img.blobcatand {
+  height: 1.8em; /* 如果需要像毛象一样大，则height和width都设置为1.8em */
+  width: 1.8em;
+  display: inline;
+  margin: 0.15em;
+  vertical-align: -0.2em; /* 表情在文字间对齐可以微调 */
+  border-radius: 0px;
+  transition: transform 0.2s ease, height 0.2s ease, width 0.2s ease;
+  box-shadow: none !important;
+}
+
+img.blobcatand:hover {
+  height: 2.4em; /* 如果需要像毛象一样大，则height和width都设置为1.8em */
+  width: 2.4em;
+}
+
+#back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 40px;
+  width: 35px; /* 按钮尺寸 */
+  height: 35px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  z-index: 999;
+  opacity: 1; /* 始终可见 */
+  transition: transform 0.4s ease;
+}
+
+/* 按钮里的图片 */
+#back-to-top img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  box-shadow: none !important;
+  filter: drop-shadow(3px 3px 0px rgba(189, 92, 51, 0.3764705882)); /* 萌萌阴影 */
+  border-radius: 5px; /* 如果你不想圆角可以去掉 */
+}
+
+/* 悬停动画（可爱的小“跳一下”） */
+#back-to-top:hover {
+  transform: scale(1.5);
+}
+
+.category-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.tag-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  background: rgba(243, 243, 243, 0);
+  border-radius: 99px;
+  font-size: 0.9rem;
+  text-decoration: none;
+  color: #333;
+  border: 2px solid #ddd;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+
+.tag-chip:hover {
+  background: #eaeaea;
+  border-color: #ccc;
+}

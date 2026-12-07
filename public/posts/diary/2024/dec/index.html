@@ -1,5 +1,18 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+<html lang="zh-CN"><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,11 +25,9 @@
     
   </title>
 
-  <link rel="shortcut icon" type="image/x-icon" href="/" />
-  
-  
-  
-  <link rel="stylesheet" href="/css/main.61861bfbbe6d402b5c207cf75563330bb1a4bc03bf3bed3778e45a061fcfa6c6cd9a7159d552dc4d42159e3f551505e50989097d4b0a01bad0d797452fa9d324.css" integrity="sha512-YYYb&#43;75tQCtcIHz3VWMzC7GkvAO/O&#43;03eORaBh/PpsbNmnFZ1VLcTUIVnj9VFQXlCYkJfUsKAbrQ15dFL6nTJA==" />
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+  {  
+  <link rel="stylesheet" href="/css/main.min.b161a3814ea2c60b94a79f7ca121920e468bc2909569c37f166565df3dc6d9bc95c6190b467a72ca256d618cf8611d0e3d2146c59a3486d3d56fe98d0a9796ad.css" integrity="sha512-sWGjgU6ixguUp598oSGSDkaLwpCVacN/FmVl3z3G2byVxhkLRnpyyiVtYYz4YR0OPSFGxZo0htPVb&#43;mNCpeWrQ==" />
   
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,10 +38,47 @@
         <main class="page-content" aria-label="Content">
             <div class="w">
                 <div class="post-meta">
-                    <p><a href="http://localhost:1313/">首页</a> | <a href="http://localhost:1313/about">关于</a> | <a href="http://localhost:1313/posts">归档</a> | <a href="http://localhost:1313/weekly">周记</a> | <a href="http://localhost:1313/friends/">友邻</a> | <a href="http://localhost:1313/goods">展柜</a> | <a href="http://localhost:1313/others">画板</a></p> 
+                    <p><a href="http://localhost:1313/">首页</a></p> 
+                    <p><a href="http://localhost:1313/about">关于</a></p> 
+                    <p><a href="http://localhost:1313/posts">归档</a></p> 
+                    <p><a href="http://localhost:1313/friends/">友邻</a></p> 
+                    <p><a href="http://localhost:1313/categories/">标签</a></p>
                 </div>
+
+
+<script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+    <button id="back-to-top">
+    <img src="/images/f8ce4d5d.gif" alt="Back to top" />
+    </button>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("back-to-top").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    });
+    </script>
+
+
 <article>
+    <div class="article_inside">
     <h1>天呐博主，这已经是咱们在博客写的第三个年终总结了</h1>
+
+    <div class="post-categories-inarticle">
+        
+            <a href="/categories/%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93">年终总结</a>
+        
+    </div>
 
     <div class="postmeta">
         <p>
@@ -43,25 +91,25 @@
 
     <div style="position: fixed; right:3px; max-width:400px; overflow:auto; top: 100px; width: 12vw; bottom:50px; font-size: 90%;">
         
-    <div class="post-toc" id="post-toc">
-        <aside>
-            <header>
-                目录
-            </header>
-            
-            
-            <nav id="TableOfContents">
+
+
+
+
+
+  <div class="post-toc" id="post-toc">
+    <aside>
+      
+      
+      <nav id="TableOfContents">
   <ul>
     <li><a href="#去年说了什么">去年说了什么</a></li>
     <li><a href="#去年的计划">去年的计划</a></li>
     <li><a href="#今年要说的话">今年要说的话</a></li>
   </ul>
 </nav>
-            
-            
-        </aside>
-        <a href="#" id="toc-toggle"></a>
-    </div>
+    </aside>
+    <a href="#" id="toc-toggle"></a>
+  </div>
 
 
     </div>
@@ -74,38 +122,38 @@
 <p>嗯……并没有看完。只开了一点头，放弃的原因是因为它的排版，一大片不分段只有句号逗号的文字真的很难读……</p>
 <p>顺便在这里总结一下今年的书单，六月之前读的就不在这里赘述了。</p>
 <table>
-  <thead>
-      <tr>
-          <th></th>
-          <th>书名</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>七月</td>
-          <td>你一生的故事 / 呼吸</td>
-      </tr>
-      <tr>
-          <td>八月</td>
-          <td>爱上浪漫 / 女佣异闻</td>
-      </tr>
-      <tr>
-          <td>九月</td>
-          <td></td>
-      </tr>
-      <tr>
-          <td>十月</td>
-          <td>少年來了</td>
-      </tr>
-      <tr>
-          <td>十一月</td>
-          <td>素食者 / 一朵桔梗花 / 瓦斯灯</td>
-      </tr>
-      <tr>
-          <td>十二月</td>
-          <td>平面国 / 克莱因壶 / 圣母 / 字母表谜案 / 偶像失格 / 六个说谎的大学生 / 奥赛罗 / 山茶文具店</td>
-      </tr>
-  </tbody>
+	<thead>
+			<tr>
+					<th></th>
+					<th>书名</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>七月</td>
+					<td>你一生的故事 / 呼吸</td>
+			</tr>
+			<tr>
+					<td>八月</td>
+					<td>爱上浪漫 / 女佣异闻</td>
+			</tr>
+			<tr>
+					<td>九月</td>
+					<td></td>
+			</tr>
+			<tr>
+					<td>十月</td>
+					<td>少年來了</td>
+			</tr>
+			<tr>
+					<td>十一月</td>
+					<td>素食者 / 一朵桔梗花 / 瓦斯灯</td>
+			</tr>
+			<tr>
+					<td>十二月</td>
+					<td>平面国 / 克莱因壶 / 圣母 / 字母表谜案 / 偶像失格 / 六个说谎的大学生 / 奥赛罗 / 山茶文具店</td>
+			</tr>
+	</tbody>
 </table>
 <p>今年读了38本，基本都是小说。去年读书的目的是我总想从书里学到些什么，今年只想看一些简单的东西，想看人与人之间的温情。</p>
 <p>莫名其妙地今年看的基本上都是日韩作家的书，わだし真是被你们东亚困住了습니다（复读）。实不相瞒上次翻开英国人写的书读到比家（我家）还大的院子就有点、</p>
@@ -168,7 +216,7 @@
 <li>
 <style>
     .blur {
-        text-shadow: #083865 0px 0px 8px;
+        text-shadow: #381a14 0px 0px 8px;
         color: transparent;
     }
     
@@ -201,11 +249,15 @@
             <a class="pre-next-btn bg" href="http://localhost:1313/posts/2024-09-05/">&lt;&lt; 스물 다섯</a>
         
         
-            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2025-07-10/">不写博客的日子在偷偷做牛马吗？ >></a>
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2501/25w01/">25w01丨决定从2025年开始写周记 >></a>
         
+    </div>
     </div>
 
     
+
+    
+        <div class="comment_inside">
         <head>
     
     <link
@@ -239,6 +291,7 @@
 
   <style>
     .wl-card {
+
         border: 0px solid #eee;
     }
 
@@ -263,12 +316,14 @@
         vertical-align: baseline;
         height: 3.4em !important;
         margin: -0.125em 0.25em;
+        box-shadow: none;
     }
 
     img.wl-emoji,
     img.vemoji {
         vertical-align: sub;
         transition: ease-out 0.6s;
+        box-shadow: none;
     }
 
     img.wl-emoji:hover,
@@ -289,6 +344,14 @@
         border-color: transparent !important;
         background: rgb(44, 130, 154);
         color: white;
+    }
+
+    .wl-meta-head ul li {
+        padding-left: 1.4em;
+    }
+
+    .wl-meta-head ul li::before {
+        left: 0em;
     }
 
     @media (max-width: 580px) {
@@ -312,7 +375,10 @@
     }
 
     .wl-panel {
-        background-color: #fffcf9;
+        background-color: #def1ff34;
+        border: 1px solid #ffffff;            
+        box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.1);
+
          
     }
 
@@ -342,27 +408,59 @@
 
 </style>
 
+        </div>
     
-    
-    
-    
-        <footer class="site-footer">
-            <p>&copy; 2022-2025 · <span id="site-running-days"></span> Days</p>
-        </footer>
-        <script>
-            function calculateRunningTime() {
-                const startDate = new Date("2022-05-02"); 
-                const today = new Date();
-                const timeDiff = today - startDate;
-                const days = Math.floor(timeDiff / (1000 * 3600 * 24));
-                document.getElementById("site-running-days").innerText = days;
-            }
-            window.onload = calculateRunningTime;
-        </script>
-    
-
 
 </article>
+
+
+    <footer class="site-footer">
+  <p>&copy; 2022-2026 · 
+    <span id="site-running-yd"></span>
+  </p>
+</footer>
+
+<script>
+  (function () {
+    
+    const start = new Date(2022, 4, 2); 
+
+    
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    
+    let anniversary = new Date(today.getFullYear(), start.getMonth(), start.getDate());
+
+    
+    if (anniversary > today) {
+      anniversary = new Date(today.getFullYear() - 1, start.getMonth(), start.getDate());
+    }
+
+    
+    const years = anniversary.getFullYear() - start.getFullYear();
+
+    
+    const days = Math.floor((today - anniversary) / 86400000);
+
+    
+    document.getElementById('site-running-yd').textContent = `${years} 年 ${days} 天`;
+  })();
+</script>
+
+
+<script src="https://immmmm.com/view-image.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  
+  if (window.ViewImage) {
+    ViewImage.init(
+      '.gallery-photo img, img.zoomable, .article_inside img:not(.blobcatand):not(.emoji), .article2_inside img:not(.blobcatand):not(.emoji)'
+    );
+  }
+});
+</script>
+
 
             </div>
         </main>
@@ -371,3 +469,5 @@
 
 <script src="https://cdn.jsdelivr.net/gh/ZhaoUncle/image@main/static/mouse-click.js"></script>
 <canvas id="mouseClickCanvas" style="position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none;"></canvas>
+
+

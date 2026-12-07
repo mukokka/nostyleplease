@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
@@ -11,11 +12,9 @@
     
   </title>
 
-  <link rel="shortcut icon" type="image/x-icon" href="/" />
-  
-  
-  
-  <link rel="stylesheet" href="/css/main.61861bfbbe6d402b5c207cf75563330bb1a4bc03bf3bed3778e45a061fcfa6c6cd9a7159d552dc4d42159e3f551505e50989097d4b0a01bad0d797452fa9d324.css" integrity="sha512-YYYb&#43;75tQCtcIHz3VWMzC7GkvAO/O&#43;03eORaBh/PpsbNmnFZ1VLcTUIVnj9VFQXlCYkJfUsKAbrQ15dFL6nTJA==" />
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+  {  
+  <link rel="stylesheet" href="/css/main.min.b161a3814ea2c60b94a79f7ca121920e468bc2909569c37f166565df3dc6d9bc95c6190b467a72ca256d618cf8611d0e3d2146c59a3486d3d56fe98d0a9796ad.css" integrity="sha512-sWGjgU6ixguUp598oSGSDkaLwpCVacN/FmVl3z3G2byVxhkLRnpyyiVtYYz4YR0OPSFGxZo0htPVb&#43;mNCpeWrQ==" />
   
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,24 +28,52 @@
     <h1>404 Not Found</h1>
 </header>
 
-                
-    
-    
-        <footer class="site-footer">
-            <p>&copy; 2022-2025 · <span id="site-running-days"></span> Days</p>
-        </footer>
-        <script>
-            function calculateRunningTime() {
-                const startDate = new Date("2022-05-02"); 
-                const today = new Date();
-                const timeDiff = today - startDate;
-                const days = Math.floor(timeDiff / (1000 * 3600 * 24));
-                document.getElementById("site-running-days").innerText = days;
-            }
-            window.onload = calculateRunningTime;
-        </script>
-    
+                <footer class="site-footer">
+  <p>&copy; 2022-2026 · 
+    <span id="site-running-yd"></span>
+  </p>
+</footer>
 
+<script>
+  (function () {
+    
+    const start = new Date(2022, 4, 2); 
+
+    
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    
+    let anniversary = new Date(today.getFullYear(), start.getMonth(), start.getDate());
+
+    
+    if (anniversary > today) {
+      anniversary = new Date(today.getFullYear() - 1, start.getMonth(), start.getDate());
+    }
+
+    
+    const years = anniversary.getFullYear() - start.getFullYear();
+
+    
+    const days = Math.floor((today - anniversary) / 86400000);
+
+    
+    document.getElementById('site-running-yd').textContent = `${years} 年 ${days} 天`;
+  })();
+</script>
+
+
+<script src="https://immmmm.com/view-image.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  
+  if (window.ViewImage) {
+    ViewImage.init(
+      '.gallery-photo img, img.zoomable, .article_inside img:not(.blobcatand):not(.emoji), .article2_inside img:not(.blobcatand):not(.emoji)'
+    );
+  }
+});
+</script>
 
             </div>
         </main>

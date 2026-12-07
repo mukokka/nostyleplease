@@ -1,5 +1,18 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+<html lang="zh-CN"><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -11,11 +24,9 @@
     
   </title>
 
-  <link rel="shortcut icon" type="image/x-icon" href="/" />
-  
-  
-  
-  <link rel="stylesheet" href="/css/main.61861bfbbe6d402b5c207cf75563330bb1a4bc03bf3bed3778e45a061fcfa6c6cd9a7159d552dc4d42159e3f551505e50989097d4b0a01bad0d797452fa9d324.css" integrity="sha512-YYYb&#43;75tQCtcIHz3VWMzC7GkvAO/O&#43;03eORaBh/PpsbNmnFZ1VLcTUIVnj9VFQXlCYkJfUsKAbrQ15dFL6nTJA==" />
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+  {  
+  <link rel="stylesheet" href="/css/main.min.b161a3814ea2c60b94a79f7ca121920e468bc2909569c37f166565df3dc6d9bc95c6190b467a72ca256d618cf8611d0e3d2146c59a3486d3d56fe98d0a9796ad.css" integrity="sha512-sWGjgU6ixguUp598oSGSDkaLwpCVacN/FmVl3z3G2byVxhkLRnpyyiVtYYz4YR0OPSFGxZo0htPVb&#43;mNCpeWrQ==" />
   
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,30 +37,71 @@
         <main class="page-content" aria-label="Content">
             <div class="w">
                 <div class="post-meta">
-                    <p><a href="http://localhost:1313/">首页</a> | <a href="http://localhost:1313/about">关于</a> | <a href="http://localhost:1313/posts">归档</a> | <a href="http://localhost:1313/weekly">周记</a> | <a href="http://localhost:1313/friends/">友邻</a> | <a href="http://localhost:1313/goods">展柜</a> | <a href="http://localhost:1313/others">画板</a></p> 
+                    <p><a href="http://localhost:1313/">首页</a></p> 
+                    <p><a href="http://localhost:1313/about">关于</a></p> 
+                    <p><a href="http://localhost:1313/posts">归档</a></p> 
+                    <p><a href="http://localhost:1313/friends/">友邻</a></p> 
+                    <p><a href="http://localhost:1313/categories/">标签</a></p>
                 </div>
+
+
+<script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+    <button id="back-to-top">
+    <img src="/images/f8ce4d5d.gif" alt="Back to top" />
+    </button>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("back-to-top").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    });
+    </script>
+
+
 <article>
+    <div class="article_inside">
     <h1>黑色的未来掌握在我手里</h1>
+
+    <div class="post-categories-inarticle">
+        
+            <a href="/categories/%E6%B1%82%E6%B1%82%E4%BD%A0%E4%BB%AC%E9%83%BD%E5%8E%BB%E7%9C%8B%E9%AA%B7%E9%AB%85%E5%9F%8E">求求你们都去看骷髅城</a>
+        
+            <a href="/categories/%E5%B0%A4%E5%85%B6%E6%98%AF%E9%B8%9F%E9%AA%B7">尤其是鸟骷</a>
+        
+    </div>
 
     <div class="postmeta">
         <p>
             <time datetime="2024-06-23T00:00:00Z">
                 2024-06-23
             </time>
-            • 约3113字
+            • 约3108字
         </p>
     </div>
 
     <div style="position: fixed; right:3px; max-width:400px; overflow:auto; top: 100px; width: 12vw; bottom:50px; font-size: 90%;">
         
-    <div class="post-toc" id="post-toc">
-        <aside>
-            <header>
-                目录
-            </header>
-            
-            
-            <nav id="TableOfContents">
+
+
+
+
+
+  <div class="post-toc" id="post-toc">
+    <aside>
+      
+      
+      <nav id="TableOfContents">
   <ul>
     <li><a href="#读了什么">读了什么</a></li>
     <li><a href="#看了什么">看了什么</a>
@@ -67,11 +119,9 @@
     <li><a href="#扔了什么">扔了什么</a></li>
   </ul>
 </nav>
-            
-            
-        </aside>
-        <a href="#" id="toc-toggle"></a>
-    </div>
+    </aside>
+    <a href="#" id="toc-toggle"></a>
+  </div>
 
 
     </div>
@@ -87,21 +137,21 @@
 </p>
   </div>
 <table>
-  <thead>
-      <tr>
-          <th></th>
-          <th>书名</th>
-          <th>💭（有的当时写读后感了 有的没写全靠回忆…）</th>
-      </tr>
-  </thead>
-  <tbody>
-      <tr>
-          <td>21</td>
-          <td>窄门</td>
-          <td>
+	<thead>
+			<tr>
+					<th></th>
+					<th>书名</th>
+					<th>💭（有的当时写读后感了 有的没写全靠回忆…）</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>21</td>
+					<td>窄门</td>
+					<td>
 <style>
     .blur {
-        text-shadow: #083865 0px 0px 8px;
+        text-shadow: #381a14 0px 0px 8px;
         color: transparent;
     }
     
@@ -114,14 +164,14 @@
 <span class="blur">刚读完的时候没有觉得很好很喜欢因为我对你们的爱情实在是没有什么兴趣，躺床上到睡前突然意识到，窄门哪里只是在说宗教和爱情呢？凡是放弃触手可得的欢愉而追求更艰难更高尚的品格的，都是在努力进窄门。但是一搜解读讨论的全部是说爱情、纯爱、回避型依恋的，你们真无聊。</span>
     
     </td>
-      </tr>
-      <tr>
-          <td>20</td>
-          <td><strong>伊凡·伊里奇之死</strong>❣️</td>
-          <td>
+			</tr>
+			<tr>
+					<td>20</td>
+					<td><strong>伊凡·伊里奇之死</strong>❣️</td>
+					<td>
 <style>
     .blur {
-        text-shadow: #083865 0px 0px 8px;
+        text-shadow: #381a14 0px 0px 8px;
         color: transparent;
     }
     
@@ -134,103 +184,103 @@
 <span class="blur">慕名而来……前两篇看到写作日期觉得哇真是搞不懂这是忏悔还是在反讽了，第三篇同名篇写得太厉害了。从读到伊凡伊里奇想被当作孩子对待那里突然哭了，然后就一直断断续续地爆哭……上帝啊如果生命本来就是没有意义的那为什么要出生和死亡呢。好害怕死亡，好害怕感受到生命逐渐消失的感觉。</span>
     
     </td>
-      </tr>
-      <tr>
-          <td>19</td>
-          <td>春宵苦短，少女前进吧！</td>
-          <td>好萌好诙谐的梦男文……</td>
-      </tr>
-      <tr>
-          <td>18</td>
-          <td>痴人之爱</td>
-          <td>我再也不在图书馆书架随便拿书了x2</td>
-      </tr>
-      <tr>
-          <td>17</td>
-          <td>真相是你的谎言</td>
-          <td>我再也不在图书馆书架随便拿书了</td>
-      </tr>
-      <tr>
-          <td>16</td>
-          <td>无颜的肖像</td>
-          <td>还行，没有其他两本好看</td>
-      </tr>
-      <tr>
-          <td>15</td>
-          <td>鼠之夜</td>
-          <td>好看！！</td>
-      </tr>
-      <tr>
-          <td>14</td>
-          <td>往复书简：初恋与不伦</td>
-          <td>没办法啊，初恋这篇是在我前一天梦到前夫哥醒来后翻完前夫哥的全部20条抖音的那天看完的……</td>
-      </tr>
-      <tr>
-          <td>13</td>
-          <td>小径分岔的花园</td>
-          <td>。看不懂。几乎是抱着“我真的一个故事也看不懂吗”的心态看完的。然后发现真的一篇都看不懂。</td>
-      </tr>
-      <tr>
-          <td>12</td>
-          <td>你的夏天还好吗</td>
-          <td>我有个朋友……</td>
-      </tr>
-      <tr>
-          <td>11</td>
-          <td>美丽的世界你在哪里</td>
-          <td>前面是健全又阴暗的情感纠缠，后面突然变成小时代顾里生日会。往来书信看得我一头雾水，是不是别人看我煞有介事的博客也是这种感觉。</td>
-      </tr>
-      <tr>
-          <td>10</td>
-          <td>远海</td>
-          <td>老师，我只是来看爱情小说的，你们这样自如又沉重地提及光州事件和坦克，让我更难受了。前半本我没有很喜欢，好多人评价其为“钝痛的梦女文”，不明白什么意思，好像表达痛的方式就是不断重复：我很痛。后面不知道哪里突然爱上了，甚至想再看一遍。好美好遗憾的初恋……</td>
-      </tr>
-      <tr>
-          <td>9</td>
-          <td><strong>国宝</strong>❣️</td>
-          <td>特别特别特别好看，不知道我哭了多少次</td>
-      </tr>
-      <tr>
-          <td>8</td>
-          <td>如果我们无法以光速前行</td>
-          <td>好喜欢《馆内遗失》，我真的看不得这种</td>
-      </tr>
-      <tr>
-          <td>7</td>
-          <td><strong>宵待草夜情</strong>❣️</td>
-          <td>特别特别特别好看，后来（上面）又看了两本连城三纪彦还不足以说明这本书有多好看吗！（吉田修一的国宝也好看到这个地步，只是吉田修一的书太厚了所以我没……）（预览完发现作者名太长排版好丑我就删了，<a href="https://docs.iceco.icu/#/read/list">作者译者详情请跳转↗️</a>）</td>
-      </tr>
-      <tr>
-          <td>6</td>
-          <td>爱鸡尾酒与生化危机</td>
-          <td>好看，爱看穿越</td>
-      </tr>
-      <tr>
-          <td>5</td>
-          <td><strong>地球尽头的温室</strong>❣️</td>
-          <td>一口气看完了然后哭着起身，同门：？</td>
-      </tr>
-      <tr>
-          <td>4</td>
-          <td><strong>横道世之介</strong>❣️</td>
-          <td>当时看完我哭着想世之介我会一直记得你的，但是抱歉我已经忘差不多了</td>
-      </tr>
-      <tr>
-          <td>3</td>
-          <td>若你倾听</td>
-          <td>（没什么好说的，真的忘了）</td>
-      </tr>
-      <tr>
-          <td>2</td>
-          <td>一间只属于自己的房间</td>
-          <td>谁能莫名其妙给我一套房子、完全够用的钱和能够写书的时间呢？</td>
-      </tr>
-      <tr>
-          <td>1</td>
-          <td>面纱</td>
-          <td>有人引这本小说的片段代我cp，我就看了，看完发现这原来是我和我担，女主最后那种鄙视厌恶却无法拒绝的心情，不就是我当楼丝……</td>
-      </tr>
-  </tbody>
+			</tr>
+			<tr>
+					<td>19</td>
+					<td>春宵苦短，少女前进吧！</td>
+					<td>好萌好诙谐的梦男文……</td>
+			</tr>
+			<tr>
+					<td>18</td>
+					<td>痴人之爱</td>
+					<td>我再也不在图书馆书架随便拿书了x2</td>
+			</tr>
+			<tr>
+					<td>17</td>
+					<td>真相是你的谎言</td>
+					<td>我再也不在图书馆书架随便拿书了</td>
+			</tr>
+			<tr>
+					<td>16</td>
+					<td>无颜的肖像</td>
+					<td>还行，没有其他两本好看</td>
+			</tr>
+			<tr>
+					<td>15</td>
+					<td>鼠之夜</td>
+					<td>好看！！</td>
+			</tr>
+			<tr>
+					<td>14</td>
+					<td>往复书简：初恋与不伦</td>
+					<td>没办法啊，初恋这篇是在我前一天梦到前夫哥醒来后翻完前夫哥的全部20条抖音的那天看完的……</td>
+			</tr>
+			<tr>
+					<td>13</td>
+					<td>小径分岔的花园</td>
+					<td>。看不懂。几乎是抱着“我真的一个故事也看不懂吗”的心态看完的。然后发现真的一篇都看不懂。</td>
+			</tr>
+			<tr>
+					<td>12</td>
+					<td>你的夏天还好吗</td>
+					<td>我有个朋友……</td>
+			</tr>
+			<tr>
+					<td>11</td>
+					<td>美丽的世界你在哪里</td>
+					<td>前面是健全又阴暗的情感纠缠，后面突然变成小时代顾里生日会。往来书信看得我一头雾水，是不是别人看我煞有介事的博客也是这种感觉。</td>
+			</tr>
+			<tr>
+					<td>10</td>
+					<td>远海</td>
+					<td>老师，我只是来看爱情小说的，你们这样自如又沉重地提及光州事件和坦克，让我更难受了。前半本我没有很喜欢，好多人评价其为“钝痛的梦女文”，不明白什么意思，好像表达痛的方式就是不断重复：我很痛。后面不知道哪里突然爱上了，甚至想再看一遍。好美好遗憾的初恋……</td>
+			</tr>
+			<tr>
+					<td>9</td>
+					<td><strong>国宝</strong>❣️</td>
+					<td>特别特别特别好看，不知道我哭了多少次</td>
+			</tr>
+			<tr>
+					<td>8</td>
+					<td>如果我们无法以光速前行</td>
+					<td>好喜欢《馆内遗失》，我真的看不得这种</td>
+			</tr>
+			<tr>
+					<td>7</td>
+					<td><strong>宵待草夜情</strong>❣️</td>
+					<td>特别特别特别好看，后来（上面）又看了两本连城三纪彦还不足以说明这本书有多好看吗！（吉田修一的国宝也好看到这个地步，只是吉田修一的书太厚了所以我没……）（预览完发现作者名太长排版好丑我就删了，<a href="https://docs.iceco.icu/#/read/list">作者译者详情请跳转↗️</a>）</td>
+			</tr>
+			<tr>
+					<td>6</td>
+					<td>爱鸡尾酒与生化危机</td>
+					<td>好看，爱看穿越</td>
+			</tr>
+			<tr>
+					<td>5</td>
+					<td><strong>地球尽头的温室</strong>❣️</td>
+					<td>一口气看完了然后哭着起身，同门：？</td>
+			</tr>
+			<tr>
+					<td>4</td>
+					<td><strong>横道世之介</strong>❣️</td>
+					<td>当时看完我哭着想世之介我会一直记得你的，但是抱歉我已经忘差不多了</td>
+			</tr>
+			<tr>
+					<td>3</td>
+					<td>若你倾听</td>
+					<td>（没什么好说的，真的忘了）</td>
+			</tr>
+			<tr>
+					<td>2</td>
+					<td>一间只属于自己的房间</td>
+					<td>谁能莫名其妙给我一套房子、完全够用的钱和能够写书的时间呢？</td>
+			</tr>
+			<tr>
+					<td>1</td>
+					<td>面纱</td>
+					<td>有人引这本小说的片段代我cp，我就看了，看完发现这原来是我和我担，女主最后那种鄙视厌恶却无法拒绝的心情，不就是我当楼丝……</td>
+			</tr>
+	</tbody>
 </table>
 <h2 id="看了什么">看了什么</h2>
 <h3 id="骷髅城">骷髅城</h3>
@@ -255,14 +305,14 @@
 <div class="shake shake-constant"></div> 
 
 <p>轮播功能我不用，强制所有人收看每一张：</p>
-<p><img src="/images/202406/%5BTSG%5Dtoridokuro%5B1080P%5D.mp4_20240601_180149.979.jpg" alt="我尖叫着暂停截下此图 好你个白毛红衣鬼……" title=" "></p>
+<p><img src="/images/202406/[TSG]toridokuro[1080P].mp4_20240601_180149.979.jpg" alt="我尖叫着暂停截下此图 好你个白毛红衣鬼……" title=" "></p>
 
 <div class="text-center">
     <p>
 我尖叫着暂停截下此图 好你个白毛红衣鬼……
 </p>
   </div>
-<p><img src="/images/202406/%5BTSG%5Dtoridokuro%5B1080P%5D.mp4_20240601_185902.954.jpg" alt="我又想看了……" title=" "></p>
+<p><img src="/images/202406/[TSG]toridokuro[1080P].mp4_20240601_185902.954.jpg" alt="我又想看了……" title=" "></p>
 
 <div class="text-center">
     <p>
@@ -272,7 +322,7 @@
 <p>剧透：
 <style>
     .blur {
-        text-shadow: #083865 0px 0px 8px;
+        text-shadow: #381a14 0px 0px 8px;
         color: transparent;
     }
     
@@ -282,17 +332,17 @@
   }
 </style>
     
-<span class="blur">看这张截图又爱上鸟兰了ㅠㅠ我们鸟兰……我们战力很强的鸟兰……明明刀都架到天魔王脖子上了的我们鸟兰……ㅠㅠ可恶2011版和上弦月都没给兰这个机会啊！</span>
+<span class="blur">看这张截图又爱上鸟兰了ㅠㅠ我们鸟兰……我们鸟兰……明明刀都架到天魔王脖子上了的我们鸟兰……ㅠㅠ可恶2011版和上弦月都没给兰这个机会啊！</span>
     
     </p>
-<p><img src="/images/202406/%5BTSG%5Dtoridokuro%5B1080P%5D.mp4_20240601_190223.980.jpg" alt="其实这一段我截了好多 但如果都放进来实在太夸张 唉我们鸟兰😭" title=" "></p>
+<p><img src="/images/202406/[TSG]toridokuro[1080P].mp4_20240601_190223.980.jpg" alt="其实这一段我截了好多 但如果都放进来实在太夸张 唉我们鸟兰😭" title=" "></p>
 
 <div class="text-center">
     <p>
 其实这一段我截了好多 但如果都放进来实在太夸张 唉我们鸟兰😭
 </p>
   </div>
-<p><img src="/images/202406/%5BTSG%5Dtoridokuro%5B1080P%5D.mp4_20240601_172855.559.jpg" alt="天魔王有自己的打坐手势" title=" "></p>
+<p><img src="/images/202406/[TSG]toridokuro[1080P].mp4_20240601_172855.559.jpg" alt="天魔王有自己的打坐手势" title=" "></p>
 
 <div class="text-center">
     <p>
@@ -385,14 +435,18 @@
 
     <div class="pre-next">
         
-            <a class="pre-next-btn bg" href="http://localhost:1313/posts/diary/2023/101112/">&lt;&lt; 年终丨2023の回顧 × 2024の26問</a>
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2024-02-08/">&lt;&lt; 十年逛三次十八楼 每次都有新感觉</a>
         
         
             <a class="pre-next-btn bg" href="http://localhost:1313/posts/2024-08-28/">人生为什么不能是星露谷 >></a>
         
     </div>
+    </div>
 
     
+
+    
+        <div class="comment_inside">
         <head>
     
     <link
@@ -426,6 +480,7 @@
 
   <style>
     .wl-card {
+
         border: 0px solid #eee;
     }
 
@@ -450,12 +505,14 @@
         vertical-align: baseline;
         height: 3.4em !important;
         margin: -0.125em 0.25em;
+        box-shadow: none;
     }
 
     img.wl-emoji,
     img.vemoji {
         vertical-align: sub;
         transition: ease-out 0.6s;
+        box-shadow: none;
     }
 
     img.wl-emoji:hover,
@@ -476,6 +533,14 @@
         border-color: transparent !important;
         background: rgb(44, 130, 154);
         color: white;
+    }
+
+    .wl-meta-head ul li {
+        padding-left: 1.4em;
+    }
+
+    .wl-meta-head ul li::before {
+        left: 0em;
     }
 
     @media (max-width: 580px) {
@@ -499,7 +564,10 @@
     }
 
     .wl-panel {
-        background-color: #fffcf9;
+        background-color: #def1ff34;
+        border: 1px solid #ffffff;            
+        box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.1);
+
          
     }
 
@@ -529,27 +597,59 @@
 
 </style>
 
+        </div>
     
-    
-    
-    
-        <footer class="site-footer">
-            <p>&copy; 2022-2025 · <span id="site-running-days"></span> Days</p>
-        </footer>
-        <script>
-            function calculateRunningTime() {
-                const startDate = new Date("2022-05-02"); 
-                const today = new Date();
-                const timeDiff = today - startDate;
-                const days = Math.floor(timeDiff / (1000 * 3600 * 24));
-                document.getElementById("site-running-days").innerText = days;
-            }
-            window.onload = calculateRunningTime;
-        </script>
-    
-
 
 </article>
+
+
+    <footer class="site-footer">
+  <p>&copy; 2022-2026 · 
+    <span id="site-running-yd"></span>
+  </p>
+</footer>
+
+<script>
+  (function () {
+    
+    const start = new Date(2022, 4, 2); 
+
+    
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    
+    let anniversary = new Date(today.getFullYear(), start.getMonth(), start.getDate());
+
+    
+    if (anniversary > today) {
+      anniversary = new Date(today.getFullYear() - 1, start.getMonth(), start.getDate());
+    }
+
+    
+    const years = anniversary.getFullYear() - start.getFullYear();
+
+    
+    const days = Math.floor((today - anniversary) / 86400000);
+
+    
+    document.getElementById('site-running-yd').textContent = `${years} 年 ${days} 天`;
+  })();
+</script>
+
+
+<script src="https://immmmm.com/view-image.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  
+  if (window.ViewImage) {
+    ViewImage.init(
+      '.gallery-photo img, img.zoomable, .article_inside img:not(.blobcatand):not(.emoji), .article2_inside img:not(.blobcatand):not(.emoji)'
+    );
+  }
+});
+</script>
+
 
             </div>
         </main>
@@ -558,3 +658,5 @@
 
 <script src="https://cdn.jsdelivr.net/gh/ZhaoUncle/image@main/static/mouse-click.js"></script>
 <canvas id="mouseClickCanvas" style="position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none;"></canvas>
+
+

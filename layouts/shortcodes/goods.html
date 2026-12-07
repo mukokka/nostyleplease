@@ -1,7 +1,7 @@
 {{- $linkFileCounts := dict -}}
 
 <!-- 遍历数据，统计每个 link 对应的文件数量 -->
-{{- range .Site.Data.goods.goods -}}
+{{- range hugo.Data.goods.goods -}}
     {{- if .link -}}
         {{- $link := .link -}}
         {{- $dir := printf "static/images/%s" $link -}}
@@ -16,7 +16,7 @@
 {{- end -}}
 
 <div class="goods">
-    {{- range .Site.Data.goods.goods -}}
+    {{- range hugo.Data.goods.goods -}}
         <div class="goods-bankuai">
             <!-- 图片部分，只有当 .link 存在时才包裹 <a> 标签 -->
             {{- if .link -}}

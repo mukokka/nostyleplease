@@ -1,3 +1,4 @@
+cat > layouts/shortcodes/neodb.html << 'EOF'
 {{ $dbUrl := .Get 0 }}
 {{ $dbApiUrl := "https://neodb.social/api/" }}
 {{ $dbType := "" }}
@@ -9,7 +10,15 @@
     {{ $dbApiUrl = "https://neodb.social/api/catalog/fetch?url=" }}
 {{ end }}
 
-{{ $dbFetch := getJSON $dbApiUrl $dbType }}
+{{ $dbFetch := dict }}
+{{ $fetchUrl := printf "%s%s" $dbApiUrl $dbType }}
+{{ with try (resources.GetRemote $fetchUrl) }}
+    {{ with .Err }}
+        {{ warnf "NeoDB获取失败: %s" . }}
+    {{ else with .Value }}
+        {{ $dbFetch = . | transform.Unmarshal }}
+    {{ end }}
+{{ end }}
 
 {{ if $dbFetch }}
     {{ $itemRating := 0 }}{{ with $dbFetch.rating }}{{ $itemRating = . }}{{ end }}
@@ -26,3 +35,4 @@
 {{else}}
     <p style="text-align: center;"><small>远程获取内容失败，请检查 API 有效性。</small></p>
 {{end}}
+EOF

@@ -1,5 +1,18 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+
+
+<script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+<html lang="zh-CN"><head>
   <meta charset="utf-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,11 +25,9 @@
     
   </title>
 
-  <link rel="shortcut icon" type="image/x-icon" href="/" />
-  
-  
-  
-  <link rel="stylesheet" href="/css/main.61861bfbbe6d402b5c207cf75563330bb1a4bc03bf3bed3778e45a061fcfa6c6cd9a7159d552dc4d42159e3f551505e50989097d4b0a01bad0d797452fa9d324.css" integrity="sha512-YYYb&#43;75tQCtcIHz3VWMzC7GkvAO/O&#43;03eORaBh/PpsbNmnFZ1VLcTUIVnj9VFQXlCYkJfUsKAbrQ15dFL6nTJA==" />
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+  {  
+  <link rel="stylesheet" href="/css/main.min.b161a3814ea2c60b94a79f7ca121920e468bc2909569c37f166565df3dc6d9bc95c6190b467a72ca256d618cf8611d0e3d2146c59a3486d3d56fe98d0a9796ad.css" integrity="sha512-sWGjgU6ixguUp598oSGSDkaLwpCVacN/FmVl3z3G2byVxhkLRnpyyiVtYYz4YR0OPSFGxZo0htPVb&#43;mNCpeWrQ==" />
   
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,10 +38,49 @@
         <main class="page-content" aria-label="Content">
             <div class="w">
                 <div class="post-meta">
-                    <p><a href="http://localhost:1313/">首页</a> | <a href="http://localhost:1313/about">关于</a> | <a href="http://localhost:1313/posts">归档</a> | <a href="http://localhost:1313/weekly">周记</a> | <a href="http://localhost:1313/friends/">友邻</a> | <a href="http://localhost:1313/goods">展柜</a> | <a href="http://localhost:1313/others">画板</a></p> 
+                    <p><a href="http://localhost:1313/">首页</a></p> 
+                    <p><a href="http://localhost:1313/about">关于</a></p> 
+                    <p><a href="http://localhost:1313/posts">归档</a></p> 
+                    <p><a href="http://localhost:1313/friends/">友邻</a></p> 
+                    <p><a href="http://localhost:1313/categories/">标签</a></p>
                 </div>
+
+
+<script src="/js/twemoji.min.js"></script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+    base: '\/my-emojis\/', 
+    folder: 'svg', 
+    ext: '.svg' 
+    });
+    });
+</script>
+
+    <button id="back-to-top">
+    <img src="/images/f8ce4d5d.gif" alt="Back to top" />
+    </button>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("back-to-top").addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    });
+    </script>
+
+
 <article>
+    <div class="article_inside">
     <h1>不写博客的日子在偷偷做牛马吗？</h1>
+
+    <div class="post-categories-inarticle">
+        
+            <a href="/categories/%E5%8E%BB%E4%BA%86%E4%BA%AC%E9%83%BD%E7%A5%9E%E6%88%B7%E5%A4%A7%E9%98%AA%E5%A7%AC%E8%B7%AF%E5%A5%88%E8%89%AF%E5%A4%A7%E9%82%B1%E5%A4%A7%E7%94%B0">去了京都神户大阪姬路奈良大邱大田</a>
+        
+            <a href="/categories/%E4%BD%86%E6%98%AF%E9%83%BD%E6%B2%A1%E5%86%99">但是都没写</a>
+        
+    </div>
 
     <div class="postmeta">
         <p>
@@ -43,14 +93,16 @@
 
     <div style="position: fixed; right:3px; max-width:400px; overflow:auto; top: 100px; width: 12vw; bottom:50px; font-size: 90%;">
         
-    <div class="post-toc" id="post-toc">
-        <aside>
-            <header>
-                目录
-            </header>
-            
-            
-            <nav id="TableOfContents">
+
+
+
+
+
+  <div class="post-toc" id="post-toc">
+    <aside>
+      
+      
+      <nav id="TableOfContents">
   <ul>
     <li><a href="#旅游旅游">旅游！旅游！</a></li>
     <li><a href="#开始游泳了">开始游泳了</a></li>
@@ -60,11 +112,9 @@
     <li><a href="#最后">最后</a></li>
   </ul>
 </nav>
-            
-            
-        </aside>
-        <a href="#" id="toc-toggle"></a>
-    </div>
+    </aside>
+    <a href="#" id="toc-toggle"></a>
+  </div>
 
 
     </div>
@@ -123,14 +173,18 @@
 
     <div class="pre-next">
         
-            <a class="pre-next-btn bg" href="http://localhost:1313/posts/diary/2024/dec/">&lt;&lt; 天呐博主，这已经是咱们在博客写的第三个年终总结了</a>
+            <a class="pre-next-btn bg" href="http://localhost:1313/posts/2501/25w11/">&lt;&lt; 25w09-11丨去打工 周记暂停！</a>
         
         
             <a class="pre-next-btn bg" href="http://localhost:1313/posts/2025-08-04/">第一次失恋虚假录 >></a>
         
     </div>
+    </div>
 
     
+
+    
+        <div class="comment_inside">
         <head>
     
     <link
@@ -164,6 +218,7 @@
 
   <style>
     .wl-card {
+
         border: 0px solid #eee;
     }
 
@@ -188,12 +243,14 @@
         vertical-align: baseline;
         height: 3.4em !important;
         margin: -0.125em 0.25em;
+        box-shadow: none;
     }
 
     img.wl-emoji,
     img.vemoji {
         vertical-align: sub;
         transition: ease-out 0.6s;
+        box-shadow: none;
     }
 
     img.wl-emoji:hover,
@@ -214,6 +271,14 @@
         border-color: transparent !important;
         background: rgb(44, 130, 154);
         color: white;
+    }
+
+    .wl-meta-head ul li {
+        padding-left: 1.4em;
+    }
+
+    .wl-meta-head ul li::before {
+        left: 0em;
     }
 
     @media (max-width: 580px) {
@@ -237,7 +302,10 @@
     }
 
     .wl-panel {
-        background-color: #fffcf9;
+        background-color: #def1ff34;
+        border: 1px solid #ffffff;            
+        box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.1);
+
          
     }
 
@@ -267,27 +335,59 @@
 
 </style>
 
+        </div>
     
-    
-    
-    
-        <footer class="site-footer">
-            <p>&copy; 2022-2025 · <span id="site-running-days"></span> Days</p>
-        </footer>
-        <script>
-            function calculateRunningTime() {
-                const startDate = new Date("2022-05-02"); 
-                const today = new Date();
-                const timeDiff = today - startDate;
-                const days = Math.floor(timeDiff / (1000 * 3600 * 24));
-                document.getElementById("site-running-days").innerText = days;
-            }
-            window.onload = calculateRunningTime;
-        </script>
-    
-
 
 </article>
+
+
+    <footer class="site-footer">
+  <p>&copy; 2022-2026 · 
+    <span id="site-running-yd"></span>
+  </p>
+</footer>
+
+<script>
+  (function () {
+    
+    const start = new Date(2022, 4, 2); 
+
+    
+    const now = new Date();
+    const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+
+    
+    let anniversary = new Date(today.getFullYear(), start.getMonth(), start.getDate());
+
+    
+    if (anniversary > today) {
+      anniversary = new Date(today.getFullYear() - 1, start.getMonth(), start.getDate());
+    }
+
+    
+    const years = anniversary.getFullYear() - start.getFullYear();
+
+    
+    const days = Math.floor((today - anniversary) / 86400000);
+
+    
+    document.getElementById('site-running-yd').textContent = `${years} 年 ${days} 天`;
+  })();
+</script>
+
+
+<script src="https://immmmm.com/view-image.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+  
+  if (window.ViewImage) {
+    ViewImage.init(
+      '.gallery-photo img, img.zoomable, .article_inside img:not(.blobcatand):not(.emoji), .article2_inside img:not(.blobcatand):not(.emoji)'
+    );
+  }
+});
+</script>
+
 
             </div>
         </main>
@@ -296,3 +396,5 @@
 
 <script src="https://cdn.jsdelivr.net/gh/ZhaoUncle/image@main/static/mouse-click.js"></script>
 <canvas id="mouseClickCanvas" style="position: fixed; left: 0; top: 0; z-index: 2147483647; pointer-events: none;"></canvas>
+
+
